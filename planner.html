@@ -264,7 +264,7 @@ $('dailyNext').onclick=()=>{let d=weekStart();d.setDate(d.getDate()+7);$('weekDa
 $('dailyToday').onclick=()=>{$('weekDate').value=isoDate(new Date());render()};
 $('dailyWeekDate').onchange=()=>{$('weekDate').value=$('dailyWeekDate').value;render()};$('exportBtn').onclick=exportData;$('importBtn').onclick=()=>$('importFile').click();$('importFile').onchange=e=>{if(e.target.files[0])importData(e.target.files[0]);e.target.value=''};
 document.addEventListener('click',handleClick);
-load();$('timezoneSelect').value=cadence.timeZone||'Europe/Lisbon';generateWeek(true);fillCats();render();$('categoryLegend').innerHTML=CATS.map(c=>'<span style="color:'+catColor(c)+';border-color:'+catColor(c)+'">'+esc(c)+'</span>').join('');
+load();$('timezoneSelect').value=cadence.timeZone||'Europe/Lisbon';fillCats();render();$('categoryLegend').innerHTML=CATS.map(c=>'<span style="color:'+catColor(c)+';border-color:'+catColor(c)+'">'+esc(c)+'</span>').join('');
 })();
 </script>
 </body></html>
