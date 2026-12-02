@@ -37,7 +37,10 @@ function publicPost(p) {
     status: String(p.status || ""),
     date: String(p.date || ""),
     time: String(p.time || ""),
-    actualAt: String(p.actualAt || "")
+    actualAt: String(p.actualAt || ""),
+    format: String(p.format || ""),
+    brief: String(p.brief || ""),
+    slotLabel: String(p.slotLabel || "")
   };
 }
 function samePost(a, b) {
