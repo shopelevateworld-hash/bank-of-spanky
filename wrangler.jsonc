@@ -4,12 +4,6 @@
   "main": "src/index.js",
   "compatibility_date": "2026-11-22",
   "keep_vars": true,
-  "secrets": {
-    "required": [
-      "PRINTFUL_API_KEY",
-      "COMMUNITY_ADMIN_TOKEN"
-    ]
-  },
   "kv_namespaces": [
     {
       "binding": "COMMUNITY_FEED",
