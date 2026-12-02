@@ -10,6 +10,12 @@
       "COMMUNITY_ADMIN_TOKEN"
     ]
   },
+  "kv_namespaces": [
+    {
+      "binding": "COMMUNITY_FEED",
+      "id": "dcca8f10476941a887f79e58f39a4b48"
+    }
+  ],
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
