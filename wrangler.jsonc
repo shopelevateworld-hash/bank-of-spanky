@@ -5,11 +5,16 @@
   "compatibility_date": "2026-11-22",
   "keep_vars": true,
   "secrets": {
-    "required": ["PRINTFUL_API_KEY"]
+    "required": [
+      "PRINTFUL_API_KEY",
+      "COMMUNITY_ADMIN_TOKEN"
+    ]
   },
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": [
+      "/api/*"
+    ]
   }
 }
