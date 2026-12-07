@@ -9,3 +9,20 @@
 @media(max-width:1050px){.campaign{padding-left:6vw;padding-right:6vw}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product-visual{height:410px}}
 @media(max-width:650px){.campaign{min-height:650px;padding-top:55px;padding-bottom:78px}.campaign-slide{object-position:58% center}.campaign-shade{background:linear-gradient(90deg,rgba(10,9,7,.82),rgba(10,9,7,.38)),linear-gradient(0deg,rgba(10,9,7,.35),transparent 45%)}.shop-header{height:70px;padding:0 4vw}.brand img{width:36px;height:36px}.brand b{font-size:14px}.shop-header nav{gap:13px}.shop-header nav a{font-size:7px;letter-spacing:.09em}.header-action{display:none}.campaign{display:flex;flex-direction:column;align-items:stretch;padding:43px 6vw 75px;gap:30px}.campaign h1{font-size:clamp(72px,17vw,94px)}.campaign-description{font-size:12px}.campaign-notes{margin-top:34px;gap:15px;font-size:7px}campaign-ribbon{height:43px;padding:0 3vw;font-size:6px;letter-spacing:.08em}.campaign-ribbon span:nth-of-type(2){display:none}.collection{padding:68px 5vw 78px}.collection-heading{display:block}.collection-heading h2{font-size:49px}.collection-heading>p{margin-top:14px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.product-visual{height:250px}.product-visual img{padding:9px}.product-index{top:12px;left:12px;padding:6px 7px;font-size:6px}.product-info{padding:12px 10px}.product-info h3{font-size:15px}.product-subtitle{font-size:6px}.product-price{font-size:21px;margin:10px 0 12px}.order-button{min-height:40px;padding:0 9px;font-size:7px;letter-spacing:.1em}.product-meta{font-size:7px}.closing-banner{padding:68px 6vw}.shop-footer{flex-wrap:wrap;justify-content:center;text-align:center}.shop-footer>span{width:100%;order:3}.shop-footer>a:last-child{font-size:7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* THE 1% COLLECTION FEATURE */
+.one-percent-promo{min-height:390px;position:relative;overflow:hidden;display:flex;align-items:center;padding:65px 9vw;background:radial-gradient(ellipse at 78% 50%,#351719 0%,#191211 25%,#0b0b0a 70%);border-top:1px solid #382b22;border-bottom:1px solid #382b22;color:#f5eee2}
+.one-percent-promo:before{content:"";position:absolute;right:8%;top:50%;width:310px;height:310px;transform:translateY(-50%);border:1px solid #b58a4355;border-radius:50%;box-shadow:0 0 0 22px #b58a430a,0 0 0 60px #b58a4307}
+.one-percent-mark{position:absolute;right:15%;top:50%;transform:translateY(-50%);font:italic 190px/.8 "Playfair Display",Georgia,serif;color:#d1a65b24;letter-spacing:-.1em}
+.one-percent-mark span{font-size:65px;color:#b58a4355}
+.one-percent-copy{position:relative;z-index:1;max-width:620px}
+.one-percent-kicker{display:flex;align-items:center;gap:10px;margin:0 0 15px;color:#d9bd8d;font-size:8px;font-weight:900;letter-spacing:.2em}
+.one-percent-kicker i{width:25px;height:1px;background:#9b282e}
+.one-percent-copy h2{margin:0;font:600 clamp(55px,7vw,88px)/.83 "Playfair Display",Georgia,serif;letter-spacing:-.06em}
+.one-percent-copy h2 em{color:#c29a54;font-weight:500}
+.one-percent-copy>p:not(.one-percent-kicker){max-width:440px;margin:20px 0;color:#c2b8aa;font-size:12px;line-height:1.9}
+.one-percent-copy>a{display:inline-flex;align-items:center;gap:32px;margin-top:7px;padding:16px 20px;border:1px solid #a98245;color:#e7d2a5;font-size:8px;font-weight:900;letter-spacing:.16em;transition:.2s}
+.one-percent-copy>a:hover{background:#b58a43;color:#100e0b}
+.one-percent-copy>a b{font-size:15px}
+.one-percent-foot{position:absolute;left:9vw;right:9vw;bottom:19px;display:flex;justify-content:space-between;color:#81766a;font-size:7px;font-weight:900;letter-spacing:.18em}
+@media(max-width:650px){.one-percent-promo{min-height:390px;padding:55px 6vw 75px}.one-percent-mark{right:-2%;font-size:135px}.one-percent-mark span{font-size:45px}.one-percent-copy h2{font-size:62px}.one-percent-foot{left:6vw;right:6vw;font-size:6px}.one-percent-foot span:nth-child(2){display:none}}
