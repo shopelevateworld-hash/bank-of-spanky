@@ -373,7 +373,7 @@ posts=posts.map(p=>{
 if(!p.date||p.date<'2026-12-09'||p.date>'2026-12-20')return p;
 if(p.brief&&p.brief.trim()&&p.format&&p.format!=='No image')return p;
 const s=styles[p.category]||styles['Bank of Spanky Universe'];
-const idea=String(p.copy||'').replace(/https?:\\/\\/\\S+/g,'').replace(/[“”"💀🏦🔐💛🔥🚀😂📉🐂]/g,'').trim().slice(0,190);
+const idea=String(p.copy||'').replace(/https?:\/\/\S+/g,'').replace(/[“”"💀🏦🔐💛🔥🚀😂📉🐂]/g,'').trim().slice(0,190);
 let detail='';
 if(p.category==='NFT Hype — NYM Collection'){
 detail='Use the exact supplied NOT YOUR MONEY / NYM character artwork as the hero subject; do not redesign, replace, invent or alter the NFT character. Show one or several authentic cards with premium gallery presentation. Orange is the NFT category accent; keep the overall black-and-gold Bank identity.';
