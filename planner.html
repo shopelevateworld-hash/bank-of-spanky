@@ -344,7 +344,7 @@ posts.push({id:id(),category,style:category==='Financial Education'?'Financial l
 }
 });
 day.nft.forEach((item,i)=>{
-const copy='“'+item[0]+'” 💀\\n'+item[1]+'https://gravemint.io/mint/2nw995';
+const copy='“'+item[0]+'” 💀\n'+item[1]+'https://gravemint.io/mint/2nw995';
 const time=i===0?'19:00':'21:00';
 if(!posts.some(p=>p.date===day.date&&p.copy===copy)){
 posts.push({id:id(),category:'NFT Hype — NYM Collection',style:'NYM NFT hype',slotLabel:'NYM NFT HYPE '+(i+1)+' · ORANGE',copy,format:'No image',brief:'',status:'draft',date:day.date,time,createdAt,actualAt:'',generated:true,orangeCard:true,featuredCampaign:'dec-09-to-20-six-post-daily-plan'});added++;
