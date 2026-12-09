@@ -229,20 +229,128 @@ for(let day=0;day<7;day++){let d=new Date(start);d.setDate(d.getDate()+day);let 
 for(let j=0;j<2;j++){let x=ideas[day*2+j];posts.push({id:id(),category:'NFT Vault',style:'Daily Orange',slotLabel:'NFT MINT HYPE '+(j+1),copy:x[0],format:'1:1 square',brief:x[1],status:'draft',date:ds,time:j===0?'11:30':'19:00',createdAt:new Date().toISOString(),actualAt:'',generated:true,orangeCard:true});added++;}}
 save();switchView('dailyView');alert(added+' orange NFT mint-hype tweets added across the selected week (2 per day).');
 }
-function importDec9FeaturedTweets(){
-const markerKey='bos_featured_tweets_2026_12_09_v1';
-if(localStorage.getItem(markerKey)==='1'){return false;}
-const date='2026-12-09',createdAt=new Date().toISOString();
-const items=[
-{category:'Magazine',style:'Magazine / brand editorial',slotLabel:'MAGAZINE · SILVER',time:'09:00',copy:"THE WORLD DOESN'T NEED ANOTHER BANK. IT NEEDS A BETTER STORY. 🏦\nA little less tradition, a little more rebellion. A little less suits and ties, a little more SPANKY.\nWelcome to a different kind of financial institution. 💀"},
-{category:'Degen Humor',style:'Degen humor',slotLabel:'DEGEN HUMOR · PURPLE',time:'11:30',copy:"My trading strategy?\nBuy the hype.\nIgnore the red flags.\nRefresh the chart 47 times.\nTell everyone I'm a long-term investor.\nFucking professional. 😂📉"},
-{category:'Crypto Culture',style:'Crypto culture',slotLabel:'CRYPTO CULTURE · BLUE',time:'13:30',copy:"Crypto is more than charts and green candles.\nIt's technology, digital ownership, communities, creativity and a whole new internet culture.\nYou came for the money. You stayed because the internet got weird. 💀🚀"},
-{category:'Financial Education',style:'Financial education',slotLabel:'FINANCIAL EDUCATION · GOLD',time:'16:00',copy:"GOLDEN RULE: NEVER RISK MONEY YOU CANNOT AFFORD TO LOSE. 🏦\nKnow the risks. Know your limits. Don't confuse hype with research or act on FOMO.\nProtect your capital before chasing returns. Education first. 💛\nGeneral financial education, not personalized financial advice."},
-{category:'NFT Hype — NYM Collection',style:'NYM NFT hype',slotLabel:'NYM NFT HYPE 1 · ORANGE',time:'19:00',orangeCard:true,copy:"“NOT YOUR MONEY. NOT YOUR ORDINARY NFT.” 💀\nHave you heard about the BANK OF SPANKY NFTs?\nMeet the NOT YOUR MONEY (NYM) collection. Explore the Bank's universe and join the Gravement community.\nFind your piece and mint here:\nhttps://gravemint.io/mint/2nw995"},
-{category:'NFT Hype — NYM Collection',style:'NYM NFT hype',slotLabel:'NYM NFT HYPE 2 · ORANGE',time:'21:00',orangeCard:true,copy:"“THE VAULT DOESN'T OPEN FOR EVERYONE.” 🔐\nHave you heard about the BANK OF SPANKY NFTs (NYM NFTs)?\nCollect your NYM NFT, explore Gravement and become part of the Bank's story. Stop watching from outside, homie. 💀\nMINT:\nhttps://gravemint.io/mint/2nw995"}
+function importDec9To20Plan(){
+const markerKey='bos_full_week_plan_2026_12_09_20_v1';
+if(localStorage.getItem(markerKey)==='1')return 0;
+const createdAt=new Date().toISOString();
+const days=[
+{date:'2026-12-10',standard:[
+['Magazine',"A good brand doesn't need to shout every minute. It needs a point of view people recognize before they see the logo. That's the BANK OF SPANKY challenge. 🏦"],
+['Degen Humor',"Me: I'm only checking crypto for two minutes. Also me, 46 tabs later: I live here now. 😂"],
+['Crypto Culture',"Web3 works best when ownership, open networks and creative communities reinforce each other. The technology matters. The people building with it matter just as much."],
+['Financial Education',"FINANCIAL EDUCATION: Diversification is about managing concentration risk. Spreading exposure doesn't remove risk, but it can help avoid having one asset or idea decide your entire outcome."]
+],nft:[
+["THE COLLECTION HAS A NAME. THE ATTITUDE HAS NO FILTER.","Have you heard about the BANK OF SPANKY NFTs? The NOT YOUR MONEY (NYM) collection brings bold characters and Bank-of-Spanky culture together. Explore the art, find your favorite and join the Gravement conversation. Mint: "],
+["A LITTLE LESS ORDINARY. A LOT MORE SPANKY.","Have you heard about the BANK OF SPANKY NFTs — the NOT YOUR MONEY collection? Take a look through the characters, pick the collectible that speaks to you and step into the Bank's story. Explore and mint: "]
+]},
+{date:'2026-12-11',standard:[
+['Bank of Spanky Universe',"Inside the BANK OF SPANKY universe, the vault is more than a room. It's a stage for big ideas, questionable decisions and one very confident bull. 🐂"],
+['Degen Humor',"Crypto mood swings deserve their own weather forecast: 90% chance of checking the chart, scattered FOMO, and a late-night shower of hot takes. 🌦️"],
+['Community & Engagement',"SPANKY ARMY roll call: what's one crypto lesson you learned the hard way? Share the wisdom so the next homie doesn't have to pay the same tuition. 💀"],
+['Financial Education',"FINANCIAL EDUCATION: Liquidity matters. An asset can have a quoted price and still be difficult to sell quickly at a fair price. Understand the exit as well as the entry."]
+],nft:[
+["YOUR TIMELINE COULD USE A LITTLE VAULT ENERGY.","Have you heard about the BANK OF SPANKY NFTs (NYM NFTs)? The NOT YOUR MONEY collection is a collectible chapter in the Bank's universe. Browse the artwork, join the Gravement community and mint if it's your kind of culture: "],
+["NOT EVERY COLLECTIBLE NEEDS TO PLAY IT SAFE.","Have you heard about the BANK OF SPANKY NFTs? Meet the NOT YOUR MONEY collection: bold art, unapologetic attitude and a community story still being written. Come explore the vault and mint your piece: "]
+]},
+{date:'2026-12-12',standard:[
+['Magazine',"The internet has always belonged to people willing to experiment. The best corners of it still feel handmade, unpredictable and a little bit ridiculous. Keep that energy alive."],
+['Crypto Culture',"A wallet is a tool, not a personality. Learn how it works, protect the keys and never let a flashy profile picture replace basic security."],
+['Degen Humor',"Bullish on coffee. Bearish on sleep. Neutral on my ability to stop refreshing the timeline. Happy weekend, degens. ☕📉"],
+['Financial Education',"FINANCIAL EDUCATION: A budget gives every dollar a job before impulse gives it one. Start with essentials, obligations and savings; only then consider what you can afford to put at risk."]
+],nft:[
+["THE ART IS LOUD. THE NAME IS LOUDER.","Have you heard about the BANK OF SPANKY NFTs? NOT YOUR MONEY (NYM) is the collection for people who like their digital collectibles with character. Explore the pieces, meet the community and mint on GraveMint: "],
+["A VAULT FULL OF PERSONALITY. ZERO BORING ENERGY.","Have you heard about the BANK OF SPANKY NOT YOUR MONEY NFTs? Take a tour of the collection, choose the character you connect with and join the Gravement crowd. Your next collectible is here: "]
+]},
+{date:'2026-12-13',standard:[
+['Bank of Spanky Universe',"Sunday at the Bank: polish the gold, question the rules, keep the humor sharp and make room for the next big creative idea. 🏦"],
+['Building / Behind the Scenes',"Good creative work is iteration: sketch, test, refine, repeat. The goal is not to ship noise. It's to make every part of the BANK OF SPANKY world feel connected."],
+['Degen Humor',"Sunday reset checklist: hydrate, touch grass, review the week, stop arguing with strangers about candles. One of these tasks will be ignored. 😂"],
+['Financial Education',"FINANCIAL EDUCATION: Compound growth describes returns earning returns over time. It is not a guarantee; fees, losses, inflation and time all affect the real outcome."]
+],nft:[
+["SUNDAY PLANS? TAKE A LOOK INSIDE THE VAULT.","Have you heard about the BANK OF SPANKY NFTs — the NOT YOUR MONEY collection? Spend a minute with the artwork, find your favorite character and see what the Gravement community is about. Explore and mint: "],
+["THE NEXT CHAPTER STARTS WITH A COLLECTIBLE.","Have you heard about the BANK OF SPANKY NFTs? NYM is our NOT YOUR MONEY collection: a visual piece of the Bank's story and an invitation to explore the community. Check the collection and mint here: "]
+]},
+{date:'2026-12-14',standard:[
+['Magazine',"Monday reminder: attention is the internet's most expensive currency. Earn it with ideas, consistency and a voice that doesn't sound like everybody else's."],
+['Crypto Culture',"The strongest crypto conversations go beyond price. Ask about governance, security, usability, transparency and whether a product solves a real problem."],
+['Degen Humor',"New week, same degen. I said I'd be more disciplined this week. Then the timeline posted a frog wearing a tiny suit. 🐸"],
+['Financial Education',"FINANCIAL EDUCATION: Volatility measures how sharply an asset's price moves. Big swings can create opportunity and serious losses. Never mistake movement for certainty."]
+],nft:[
+["MONDAY CALLED. IT WANTS A BETTER PROFILE PIC.","Have you heard about the BANK OF SPANKY NFTs (NYM NFTs)? The NOT YOUR MONEY collection brings its own characters and attitude. Browse the collection, join the Gravement conversation and mint if you like what you see: "],
+["THE BANK IS OPEN FOR COLLECTORS.","Have you heard about the BANK OF SPANKY NFTs? Explore NOT YOUR MONEY, discover the characters and become part of the Bank's growing creative universe. Take a look and mint on GraveMint: "]
+]},
+{date:'2026-12-15',standard:[
+['Bank of Spanky Universe',"A black-marble lobby. Gold details. A bull with main-character energy. BANK OF SPANKY is building a world where finance culture meets internet mischief."],
+['Community & Engagement',"Community question: what makes you stay with a Web3 project — the art, the product, the people, the transparency or the laughs? Tell us what actually matters."],
+['Degen Humor',"My risk management strategy is getting better. I now panic in a more organized fashion. Growth. 😂"],
+['Financial Education',"FINANCIAL EDUCATION: Before using leverage, understand liquidation, interest, fees and how quickly losses can grow. Leverage magnifies outcomes in both directions."]
+],nft:[
+["NOT YOUR AVERAGE DIGITAL COLLECTIBLE.","Have you heard about the BANK OF SPANKY NFTs? The NOT YOUR MONEY collection mixes distinctive character art with the Bank's irreverent universe. Find your favorite, explore Gravement and mint here: "],
+["SOME VAULTS HOLD GOLD. OURS HOLDS ATTITUDE.","Have you heard about the BANK OF SPANKY NOT YOUR MONEY NFTs? Come explore the collection, choose a character and join the community around the Bank's story. Mint your collectible: "]
+]},
+{date:'2026-12-16',standard:[
+['Magazine',"A little internet culture can turn a simple idea into a shared language. Memes, art and community rituals are not decoration; they're how online worlds become recognizable."],
+['Building / Behind the Scenes',"Behind every polished visual is a pile of drafts, tests and tiny corrections. The details matter — especially when a character or collection needs to stay recognizable."],
+['Crypto Culture',"Self-custody means taking responsibility for access to your assets. Learn seed-phrase safety, verify addresses and ignore anyone asking you to reveal your recovery phrase."],
+['Financial Education',"FINANCIAL EDUCATION: A seed phrase is effectively a master key. Never share it, store it in public notes or enter it after following a random message or link."]
+],nft:[
+["THE CHARACTERS ARE WAITING. THE VAULT IS OPEN.","Have you heard about the BANK OF SPANKY NFTs (NYM NFTs)? Explore the NOT YOUR MONEY characters, find the artwork you connect with and come meet the Gravement community. Mint here: "],
+["A COLLECTIBLE WITH A WHOLE LOT OF CHARACTER.","Have you heard about the BANK OF SPANKY NFTs? NYM stands for NOT YOUR MONEY — a collection built around the Bank's visual identity and story. Explore the pieces and mint on GraveMint: "]
+]},
+{date:'2026-12-17',standard:[
+['Bank of Spanky Universe',"The Bank's house rules: think independently, keep receipts, respect the community and never let a suit convince you that humor is unprofessional. 💀"],
+['Degen Humor',"Crypto group chat: one person posts a chart, one posts a meme, one says 'we are so early', and nobody remembers why we opened the chat. 😂"],
+['Community & Engagement',"What's one tool, creator or resource that genuinely helped you understand Web3 better? Drop it below — useful recommendations beat empty hype."],
+['Financial Education',"FINANCIAL EDUCATION: Check fees before moving funds. Network fees, exchange spreads and withdrawal charges can quietly change the cost of a transaction."]
+],nft:[
+["A NEW TAB FOR YOUR DIGITAL COLLECTION.","Have you heard about the BANK OF SPANKY NFTs? The NOT YOUR MONEY collection is ready to explore. Check out the artwork, pick a favorite and join the Gravement community if the vibe is yours: "],
+["THE NAME IS NOT YOUR MONEY. THE ART IS YOUR CALL.","Have you heard about the BANK OF SPANKY NYM NFTs? Browse the collection, discover its characters and step into the Bank's creative universe. Explore and mint your collectible: "]
+]},
+{date:'2026-12-18',standard:[
+['Magazine',"Friday thought: the most interesting brands don't just sell a product. They create a world people want to revisit, contribute to and talk about."],
+['Crypto Culture',"DYOR is more than typing four letters. Read primary sources, compare claims, understand incentives and be comfortable saying 'I don't know yet.'"],
+['Degen Humor',"Friday forecast: high chance of memes, low chance of logging off on time. Please plan accordingly. 📈😂"],
+['Financial Education',"FINANCIAL EDUCATION: Beware of urgency. Scams often use countdowns, fake support accounts and pressure to act immediately. Pause, verify and use official channels."]
+],nft:[
+["FRIDAY NIGHT, VAULT LIGHTS ON.","Have you heard about the BANK OF SPANKY NFTs? Take a look at NOT YOUR MONEY, meet the collection's characters and see what the Gravement community is building around the Bank's story. Mint: "],
+["THE WEEKEND DESERVES BETTER ART.","Have you heard about the BANK OF SPANKY NOT YOUR MONEY NFTs? Explore the collection, choose a piece that fits your taste and join the conversation in Gravement. Find the mint here: "]
+]},
+{date:'2026-12-19',standard:[
+['Bank of Spanky Universe',"Weekend mode at the Bank: black marble, gold light, bold ideas and absolutely no corporate elevator music. Welcome to the vault. 🏦"],
+['Degen Humor',"I came to Web3 for innovation. I stayed for the memes, the weird art and the friends who understand why a frog can be bullish. 🐸"],
+['Community & Engagement',"Saturday check-in: what are you creating, collecting, learning or building this weekend? Show the SPANKY ARMY what you're working on."],
+['Financial Education',"FINANCIAL EDUCATION: An emergency fund is designed for unexpected essentials. Keeping it accessible can reduce the pressure to sell volatile assets at a bad time."]
+],nft:[
+["WEEKEND MISSION: FIND YOUR FAVORITE.","Have you heard about the BANK OF SPANKY NFTs (NYM NFTs)? Browse the NOT YOUR MONEY collection, choose the character that catches your eye and explore the Gravement community. Mint here: "],
+["YOUR COLLECTION. YOUR TASTE. OUR SPANKY UNIVERSE.","Have you heard about the BANK OF SPANKY NFTs? The NYM collection is a chance to own a piece of the Bank's digital art story. Explore the characters and mint on GraveMint: "]
+]},
+{date:'2026-12-20',standard:[
+['Magazine',"A community becomes a culture when people bring their own ideas, humor and creativity. The best brands leave room for that instead of trying to control every conversation."],
+['Building / Behind the Scenes',"A strong visual identity is built through consistency: recognizable characters, considered typography, intentional color and a world that feels connected across every touchpoint."],
+['Crypto Culture',"Digital ownership is only one part of Web3. The experience around it — discovery, usability, security and community — is what makes the technology meaningful to people."],
+['Financial Education',"FINANCIAL EDUCATION: Separate a project's claims from independently verifiable facts. Read the documentation, check dates and remember that a confident post is not proof."]
+],nft:[
+["SUNDAY SCROLL? MAKE A STOP AT THE VAULT.","Have you heard about the BANK OF SPANKY NFTs? NOT YOUR MONEY is our collectible series — explore the artwork, discover the characters and join the Gravement conversation. Mint your piece: "],
+["CLOSE THE WEEK WITH A LITTLE SPANKY ENERGY.","Have you heard about the BANK OF SPANKY NFTs (NYM NFTs)? Take a final look at the NOT YOUR MONEY collection this week, pick your favorite and step into the Bank's universe. Explore and mint: "]
+]}
 ];
 let added=0;
-items.forEach(p=>{if(!posts.some(x=>x.date===date&&x.copy===p.copy)){posts.push({id:id(),...p,format:'No image',brief:'',status:'draft',date,time:p.time,createdAt,actualAt:'',generated:true,featuredCampaign:'dec-09-six-post-set'});added++;}});
+days.forEach(day=>{
+const standardTimes=['09:00','11:30','13:30','16:00'];
+day.standard.forEach((item,i)=>{
+const category=item[0],copy=item[1],time=standardTimes[i];
+if(!posts.some(p=>p.date===day.date&&p.copy===copy)){
+posts.push({id:id(),category,style:category==='Financial Education'?'Financial literacy':category,slotLabel:category.toUpperCase(),copy,format:'No image',brief:'',status:'draft',date:day.date,time,createdAt,actualAt:'',generated:true,featuredCampaign:'dec-09-to-20-six-post-daily-plan'});added++;
+}
+});
+day.nft.forEach((item,i)=>{
+const copy='“'+item[0]+'” 💀\\n'+item[1]+'https://gravemint.io/mint/2nw995';
+const time=i===0?'19:00':'21:00';
+if(!posts.some(p=>p.date===day.date&&p.copy===copy)){
+posts.push({id:id(),category:'NFT Hype — NYM Collection',style:'NYM NFT hype',slotLabel:'NYM NFT HYPE '+(i+1)+' · ORANGE',copy,format:'No image',brief:'',status:'draft',date:day.date,time,createdAt,actualAt:'',generated:true,orangeCard:true,featuredCampaign:'dec-09-to-20-six-post-daily-plan'});added++;
+}
+});
+});
 localStorage.setItem(KEY,JSON.stringify(posts));
 localStorage.setItem(markerKey,'1');
 return added;
@@ -276,7 +384,7 @@ $('queueSelectAll').addEventListener('change',e=>{document.querySelectorAll('#we
 $('weekCards').addEventListener('change',e=>{if(e.target.classList.contains('queue-select-item'))updateQueueSelection();});
 $('queueDeleteSelected').onclick=()=>deleteQueueTweets([...document.querySelectorAll('#weekCards .queue-select-item:checked')].map(c=>c.value));
 document.addEventListener('click',handleClick);
-load();importDec9FeaturedTweets();$('timezoneSelect').value=cadence.timeZone||'Europe/Lisbon';fillCats();render();$('categoryLegend').innerHTML=CATS.map(c=>'<span style="color:'+catColor(c)+';border-color:'+catColor(c)+'">'+esc(c)+'</span>').join('');
+load();importDec9To20Plan();$('timezoneSelect').value=cadence.timeZone||'Europe/Lisbon';fillCats();render();$('categoryLegend').innerHTML=CATS.map(c=>'<span style="color:'+catColor(c)+';border-color:'+catColor(c)+'">'+esc(c)+'</span>').join('');
 })();
 </script>
 </body></html>
