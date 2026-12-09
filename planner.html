@@ -355,6 +355,49 @@ localStorage.setItem(KEY,JSON.stringify(posts));
 localStorage.setItem(markerKey,'1');
 return added;
 }
+function enrichDec9To20VisualPrompts(){
+const markerKey='bos_visual_prompts_dec09_20_v1';
+if(localStorage.getItem(markerKey)==='1')return 0;
+const styles={
+'Magazine':{format:'16:9 landscape',look:'premium financial-culture magazine cover image, sophisticated editorial composition, cinematic black marble architecture, restrained silver accents and warm gold highlights'},
+'Degen Humor':{format:'1:1 square',look:'witty, visually clever crypto-culture editorial still life, playful visual metaphor, polished black marble setting, rich gold props and a subtle purple accent'},
+'Crypto Culture':{format:'16:9 landscape',look:'modern Web3 culture editorial image, abstract digital networks and creative community energy, refined blue and gold light against black marble'},
+'Financial Education':{format:'4:5 portrait',look:'clear, trustworthy financial education editorial illustration, elegant gold objects and precise visual symbolism on black marble, warm gold lighting, calm premium composition'},
+'Bank of Spanky Universe':{format:'16:9 landscape',look:'iconic BANK OF SPANKY universe, monumental black marble bank architecture, rich gold vault details, dramatic cinematic lighting, luxury campaign photography'},
+'Community & Engagement':{format:'4:5 portrait',look:'authentic creative community editorial photograph, diverse independent creators collaborating around a black marble table, warm gold lighting, welcoming and energetic'},
+'Building / Behind the Scenes':{format:'4:5 portrait',look:'premium behind-the-scenes creative studio photograph, black notebooks, design sketches, gold pen, production details and warm cinematic lighting'},
+'NFT Hype — NYM Collection':{format:'1:1 square',look:'high-end NOT YOUR MONEY NFT collection campaign visual, dramatic black marble vault, rich gold and vivid orange glow, exact supplied BANK OF SPANKY NFT artwork displayed as collectible cards'}
+};
+let changed=0;
+posts=posts.map(p=>{
+if(!p.date||p.date<'2026-12-09'||p.date>'2026-12-20')return p;
+if(p.brief&&p.brief.trim()&&p.format&&p.format!=='No image')return p;
+const s=styles[p.category]||styles['Bank of Spanky Universe'];
+const idea=String(p.copy||'').replace(/https?:\\/\\/\\S+/g,'').replace(/[“”"💀🏦🔐💛🔥🚀😂📉🐂]/g,'').trim().slice(0,190);
+let detail='';
+if(p.category==='NFT Hype — NYM Collection'){
+detail='Use the exact supplied NOT YOUR MONEY / NYM character artwork as the hero subject; do not redesign, replace, invent or alter the NFT character. Show one or several authentic cards with premium gallery presentation. Orange is the NFT category accent; keep the overall black-and-gold Bank identity.';
+}else if(p.category==='Financial Education'){
+detail='Translate the educational point into one simple, immediately understandable visual metaphor. Keep it factual and neutral: no fake numbers, price charts, performance claims, logos or readable text.';
+}else if(p.category==='Degen Humor'){
+detail='Build one funny visual punchline around the post idea, with tasteful internet-native humor. Keep it clever rather than cluttered; no memes with illegible text.';
+}else if(p.category==='Community & Engagement'){
+detail='Make the people and shared creative energy the focus; natural candid body language, inclusive atmosphere, polished editorial photography, no fake event branding.';
+}else if(p.category==='Building / Behind the Scenes'){
+detail='Show real-feeling creative process details and work-in-progress materials; avoid fake dashboards, fake metrics or legible screen text.';
+}else if(p.category==='Crypto Culture'){
+detail='Suggest digital ownership, online culture and connected communities through refined abstract visual elements, not generic coin piles or speculative price imagery.';
+}else{
+detail='Create a distinctive editorial composition that communicates the post idea without adding slogans, captions or fake brand marks.';
+}
+const brief='Create a '+s.format+' BANK OF SPANKY campaign image inspired by this post: "'+idea+'". Visual direction: '+s.look+'. '+detail+' Art direction: ultra-premium, intentional composition, strong focal point, realistic materials, cinematic depth, polished lighting, high detail. Palette: deep black, obsidian marble and rich metallic gold; use the category accent subtly. No watermark, no random lettering, no extra text, no distorted logos, no collage, no borders. Keep the artwork clean and ready for X.';
+changed++;
+return {...p,format:s.format,brief,visualPromptVersion:1};
+});
+if(changed){localStorage.setItem(KEY,JSON.stringify(posts));}
+localStorage.setItem(markerKey,'1');
+return changed;
+}
 function clearAllCampaign(){if(!confirm('Delete ALL tweets from this planner on this browser? X Polls will be preserved. This cannot be undone. Export a backup first if needed.'))return;posts=posts.filter(p=>p.style==='X Poll');save();alert('All tweets deleted. X Polls were preserved.')}
 function addGiveawayCampaign(){let start=weekStart(),items=[['BANK OF SPANKY GENESIS NFT GIVEAWAY 🎁🏦 We’re spotlighting the Genesis collection. Follow the campaign details and eligibility rules in our official post before participating.','Three premium Genesis NFT display cards inside a black marble vault, gold accents.'],['GENESIS GIVEAWAY ROUND 2 🔑 What does the BANK OF SPANKY Genesis collection mean to you? Share your answer and check the official giveaway rules.','Gold vault key and digital collectible frame, dramatic premium campaign lighting.'],['Last call to check the BANK OF SPANKY GENESIS NFT giveaway details. Read the rules, confirm eligibility and participate only through official channels. 🏦','Elegant black-and-gold vault scene with collectible display and clear negative space.']];let n=0;items.forEach((s,i)=>{let d=new Date(start);d.setDate(d.getDate()+i*2);let ds=isoDate(d);if(posts.filter(p=>p.date===ds).length>=4)return;posts.push({id:id(),category:'NFT Vault',style:'Genesis NFT giveaway',copy:s[0],format:'1:1 square',brief:s[1],status:'draft',date:ds,time:'19:00',createdAt:new Date().toISOString(),actualAt:'',generated:true});n++});save();alert(n+' giveaway drafts imported. Add exact rules, eligibility and dates before posting.')}
 function generateNFTMintCampaign(){let start=weekStart(),ideas=[['1111 NFTs. One VAULT. One Bank. 🏦 The BANK OF SPANKY NOT YOUR MONEY collection is live on GraveMint at 0.069 SOL per mint. Holders can access the SPANKY VAULT and take part in shaping the Bank’s community decisions. 🔐\\nMint: https://gravemint.io/mint/2nw995','NFT card collection arranged like a premium black-and-gold vault display.'],['Not just a collectible—your key to the SPANKY VAULT. 🗝️ Explore the BANK OF SPANKY 1111 NFT collection, mint at 0.069 SOL and join the community conversation around the Bank.\\nhttps://gravemint.io/mint/2nw995','Golden vault key and NFT card on black marble, cinematic luxury lighting.'],['Who gets a say in the Bank? Our NFT holders are invited into the SPANKY VAULT and community discussions to help shape decisions and ideas. 1111 collection · 0.069 SOL. 🏦\\nhttps://gravemint.io/mint/2nw995','Black marble boardroom with gold chairs and glowing NFT access cards, no readable text.'],['The VAULT is open. 🔐 BANK OF SPANKY NOT YOUR MONEY NFTs are live on GraveMint. Collectors can unlock access to the SPANKY VAULT and participate in community discussions and decisions.\\nMint at 0.069 SOL: https://gravemint.io/mint/2nw995','Open monumental gold bank vault with collectible NFT cards inside, dark luxury aesthetic.'],['1111 pieces. The Bank is bigger than a thumbnail. 🏦 Mint a NOT YOUR MONEY NFT to explore the SPANKY VAULT, connect with the community and have a voice in project discussions.\\n0.069 SOL · https://gravemint.io/mint/2nw995','Luxury editorial campaign visual: NFT card and gold voting token on obsidian desk.'],['SPANKY ARMY—who’s stepping into the VAULT? 💀🏦 The BANK OF SPANKY NFT collection is live: 1111 collectibles, mint price 0.069 SOL, community access and a chance to participate in Bank discussions.\\nhttps://gravemint.io/mint/2nw995','Black-and-gold vault entrance with a crowd of stylized NFT silhouettes, cinematic.'],['Your NFT. Your access. Your voice in the conversation. 🔑 Explore the BANK OF SPANKY NOT YOUR MONEY collection on GraveMint and discover the SPANKY VAULT. 1111 collection · 0.069 SOL.\\nMint here: https://gravemint.io/mint/2nw995','Premium gold NFT access card with subtle governance-themed imagery, black marble backdrop.']],n=0;let end=new Date(start);end.setDate(end.getDate()+6);posts=posts.filter(p=>!(p.date>=isoDate(start)&&p.date<=isoDate(end)&&p.style==='NFT Mint Hype'&&p.status==='draft'));for(let day=0;day<7;day++){let d=new Date(start);d.setDate(d.getDate()+day);let s=ideas[day];posts.push({id:id(),category:'NFT Vault',style:'NFT Mint Hype',copy:s[0],format:'1:1 square',brief:s[1],status:'draft',date:isoDate(d),time:'12:00',createdAt:new Date().toISOString(),actualAt:'',generated:true});n++}save();switchView('dailyView');alert(n+' daily NFT mint-hype tweets added for this week.');}
@@ -384,7 +427,7 @@ $('queueSelectAll').addEventListener('change',e=>{document.querySelectorAll('#we
 $('weekCards').addEventListener('change',e=>{if(e.target.classList.contains('queue-select-item'))updateQueueSelection();});
 $('queueDeleteSelected').onclick=()=>deleteQueueTweets([...document.querySelectorAll('#weekCards .queue-select-item:checked')].map(c=>c.value));
 document.addEventListener('click',handleClick);
-load();importDec9To20Plan();$('timezoneSelect').value=cadence.timeZone||'Europe/Lisbon';fillCats();render();$('categoryLegend').innerHTML=CATS.map(c=>'<span style="color:'+catColor(c)+';border-color:'+catColor(c)+'">'+esc(c)+'</span>').join('');
+load();importDec9To20Plan();enrichDec9To20VisualPrompts();$('timezoneSelect').value=cadence.timeZone||'Europe/Lisbon';fillCats();render();$('categoryLegend').innerHTML=CATS.map(c=>'<span style="color:'+catColor(c)+';border-color:'+catColor(c)+'">'+esc(c)+'</span>').join('');
 })();
 </script>
 </body></html>
