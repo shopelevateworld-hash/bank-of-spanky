@@ -567,6 +567,89 @@ The goal is to make BANK OF SPANKY recognizable, entertaining, memorable and wor
 
 **Build the brand. Make them laugh. Tell the story. Keep the bank open.**
 
-## 17. CHANGE LOG
+
+## 18. X CONTENT CATEGORY LABEL SYSTEM — REPEATABLE DAILY FORMAT
+
+Every generated X post must carry a clear category label in the content planner and in the draft output. Labels make the content mix visible, searchable and repeatable. Use the category name consistently; do not invent a new label for a familiar post.
+
+### Standard content categories
+
+| Category label | Planner label color | Purpose and editorial direction |
+|---|---|---|
+| MAGAZINE | Silver / neutral | Editorial-style observations, culture commentary, sharp mini-essays, interesting facts and polished brand-world storytelling. Should feel like a distinctive magazine voice, not a press release. |
+| DEGEN HUMOR | Purple | Funny, irreverent, cheeky crypto situations, memes, absurdity, playful swearing and relatable market behavior. |
+| CRYPTO CULTURE | Blue | Crypto-native conversations, blockchain and Web3 culture, NFT scene observations, market narratives and community trends. Keep claims accurate and avoid pretending to know live market facts without checking. |
+| FINANCIAL EDUCATION | GOLD | Highest-priority educational category. Practical, responsible explanations of financial concepts, risk, budgeting, diversification, volatility, scams, custody and long-term thinking. Gold is reserved for this category because useful financial literacy is the most important non-promotional content pillar. |
+| BANK OF SPANKY UNIVERSE | Black / gold | The fictional bank, vault, architecture, SPANKY character, brand lore, visual identity and campaign storytelling. |
+| COMMUNITY & ENGAGEMENT | Green | Questions, polls, replies, community participation, feedback and conversation starters. |
+| BUILDING / BEHIND THE SCENES | Teal | Real project progress, creative production, website improvements, development notes and transparent updates. Never invent progress. |
+
+### Dedicated NFT promotion category
+
+| Category label | Planner label color | Purpose |
+|---|---|---|
+| NFT HYPE — NYM COLLECTION | ORANGE | Dedicated promotional posts for the Bank of Spanky NOT YOUR MONEY (NYM) NFT collection. These posts are additional to the four standard daily posts. |
+
+NFT HYPE posts must be visually and editorially distinct from the standard feed. Always show the exact orange category label in generated schedules and drafts.
+
+### Daily publishing structure
+
+The default daily output is SIX posts:
+
+- Four standard posts, selected from the standard categories above. Rotate categories so the feed does not become repetitive. Include at least one FINANCIAL EDUCATION post in gold on most days; prioritize it when the schedule allows.
+- Two additional NFT HYPE — NYM COLLECTION posts, both carrying the orange label. These are separate promotional slots and do not replace the four standard posts.
+
+This is a planning target, not permission to publish automatically. Review timing, current facts and campaign relevance before scheduling.
+
+### NYM NFT hype copy rules
+
+- Begin each NFT HYPE post with a short quoted hook or quoted opening line.
+- Follow the opening with the question: "Have you heard about the BANK OF SPANKY NFTs?" or a natural variation that clearly names the collection as the NOT YOUR MONEY (NYM) NFTs.
+- Explain the invitation in lively, varied language: explore the collection, claim a collectible, join the Gravement community, access the community experience or mint a piece.
+- Use the official mint link: https://gravemint.io/mint/2nw995
+- The tone may be cheeky, provocative, irreverent and occasionally use playful profanity, while remaining readable and welcoming.
+- Vary the quoted hooks, jokes, calls to action and sentence structures. Do not copy-paste the same NFT pitch twice in one day.
+- Do not promise profits, price appreciation, guaranteed access or benefits that have not been confirmed. Describe holder benefits accurately and distinguish active access from planned features.
+- Make the collection sound like a collectible and an invitation into the brand universe, not a guaranteed investment.
+
+### Financial education — GOLD editorial standard
+
+FINANCIAL EDUCATION is the highest-priority category for credibility and audience value. Posts should be genuinely useful, clear, responsible and accessible to a general audience.
+
+Topics may include:
+- Risk and reward; why higher potential returns usually involve higher risk.
+- Volatility, market cycles and emotional decision-making.
+- Diversification and concentration risk.
+- Emergency savings, budgeting and avoiding money needed for essentials being put at risk.
+- Compound growth explained without promising outcomes.
+- Understanding fees, liquidity, leverage and debt.
+- Wallet security, custody, phishing and scam awareness.
+- Difference between investing, trading and speculation.
+- DYOR habits, source-checking and recognizing unsupported claims.
+
+Rules:
+- Give general education, not personalized financial recommendations.
+- Never tell readers to buy, sell or hold a particular asset.
+- Never imply guaranteed returns or certainty about market direction.
+- Do not fabricate statistics, current prices or expert quotations.
+- Use plain language and one clear takeaway per post.
+- When discussing volatile assets, remind readers that they can lose some or all of the money they put at risk.
+- Gold category labeling must remain exclusive to FINANCIAL EDUCATION.
+
+### Content generation and quality-control checklist
+
+For every daily batch:
+1. Generate four standard posts with a category label on each.
+2. Add two separate NFT HYPE — NYM COLLECTION posts with orange labels.
+3. Make the four standard posts meaningfully different in subject, format and tone.
+4. Prioritize one gold FINANCIAL EDUCATION post whenever practical.
+5. Make both NFT posts start with quoted hooks and include a clear collection invitation and official mint link.
+6. Check factual claims, project status and holder-benefit wording.
+7. Avoid repeating hooks or punchlines from recent posts.
+8. Keep all copy natural, concise and ready to paste into X.
+9. Keep category labels outside the tweet body when preparing copy for publication; labels are planning metadata, not mandatory tweet text.
+
+
+## 19. CHANGE LOG
 
 - **2026-11-26 — v1.0:** Initial Bank of Spanky marketing strategy reference created. Established brand positioning, content pillars, DEGEN MODE voice, visual marketing direction, campaign operating model, community engagement, weekly planning workflow and performance review principles.
