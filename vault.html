@@ -57,10 +57,25 @@ h1{font:500 clamp(42px,7vw,82px)/.94 "Cormorant Garamond",Georgia,serif;letter-s
 .vault-core p{position:relative;z-index:1;color:#aeb9ad;font-size:9px;line-height:1.8;max-width:260px;letter-spacing:.08em;margin:0}
 .core-seal{position:relative;z-index:1;margin-top:22px;border:1px solid #d6b66b66;color:var(--gold2);border-radius:30px;padding:10px 17px;font-size:8px;letter-spacing:.2em}
 .pos-a{grid-column:1;grid-row:1}.pos-b{grid-column:3;grid-row:1}.pos-c{grid-column:1;grid-row:2}.pos-d{grid-column:3;grid-row:2}.pos-e{grid-column:1;grid-row:3}.pos-f{grid-column:3;grid-row:3}
+.unlock-banner{position:relative;margin:34px auto 22px;max-width:980px;overflow:hidden;border:1px solid #e4c777;border-radius:5px;background:linear-gradient(105deg,#6f5120 0%,#d6b66b 22%,#f4dfa0 50%,#b58a3d 78%,#634719 100%);color:#171207;box-shadow:0 12px 38px #0008,0 0 35px #d6b66b20,inset 0 1px #fff9;text-align:center}
+.unlock-banner:before{content:"";position:absolute;inset:3px;border:1px solid #5a421d88;pointer-events:none}
+.unlock-trigger{position:relative;z-index:1;width:100%;border:0;background:transparent;color:inherit;cursor:pointer;padding:23px 22px 21px;font:inherit}
+.unlock-kicker{display:block;font-size:8px;letter-spacing:.38em;font-weight:700;opacity:.8;margin-bottom:7px}
+.unlock-title{display:block;font:600 clamp(25px,4vw,39px)/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.06em}
+.unlock-sub{display:block;margin-top:8px;font-size:8px;letter-spacing:.2em;font-weight:700}
+.unlock-arrow{display:inline-grid;place-items:center;width:27px;height:27px;border:1px solid #4b3718;border-radius:50%;margin-left:9px;transition:transform .35s}
+.unlock-banner[aria-expanded="true"] .unlock-arrow{transform:rotate(180deg)}
+.future{display:none;max-width:1100px;margin:0 auto 30px;scroll-margin-top:30px}
+.future.is-open{display:block;animation:chapterOpen .7s ease both}
+@keyframes chapterOpen{from{opacity:0;transform:translateY(25px);clip-path:inset(0 0 100% 0)}to{opacity:1;transform:translateY(0);clip-path:inset(0 0 0 0)}}
 .extra-heading{text-align:center;margin:25px 0 20px}
 .extra-heading span{font-size:9px;letter-spacing:.32em;color:var(--gold)}
 .extra-heading h2{font:500 37px "Cormorant Garamond",Georgia,serif;margin:7px 0 0}
 .extra-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.extra-grid .node{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1),border-color .25s,box-shadow .25s}
+.future.is-open .extra-grid .node.revealed{opacity:1;transform:translateY(0)}
+.scroll-reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.scroll-reveal.revealed{opacity:1;transform:translateY(0)}
 .extra-grid .node{min-height:120px;display:block;padding:13px}
 .extra-grid .node-media{width:100%;height:116px;margin-bottom:12px;flex-basis:auto}
 .extra-grid .node h2{font-size:22px}
@@ -112,20 +127,60 @@ h1{font:500 clamp(42px,7vw,82px)/.94 "Cormorant Garamond",Georgia,serif;letter-s
 <div class="core-seal">OPEN THE VAULT &nbsp; ✦ &nbsp; EXPLORE THE MAP</div>
 </div>
 </section>
-<section id="future" class="future">
+<div class="unlock-banner" id="next-chapter-banner" aria-expanded="false">
+<button class="unlock-trigger" id="unlock-next-chapter" type="button" aria-controls="future" aria-expanded="false">
+<span class="unlock-kicker">BEYOND THE VAULT · CHAPTER TWO</span>
+<span class="unlock-title">UNLOCK WHAT COMES NEXT <span class="unlock-arrow">⌄</span></span>
+<span class="unlock-sub">TAP TO REVEAL THE NEXT 8 DESTINATIONS</span>
+</button>
+</div>
+<section id="future" class="future" aria-hidden="true">
 <div class="extra-heading"><span>THE NEXT FRONTIER</span><h2>What We're Building Next</h2></div>
 <div class="extra-grid">
-<a class="node soon" href="#experience-one"><div class="node-media"><span class="glyph">⌖</span><small>IMAGE SLOT 07</small></div><div class="node-kicker">07 / EXPERIENCE 01</div><h2>LIVE EXPERIENCE ONE</h2><p>A real-world Spanky experience.</p><span class="status">UPCOMING</span></a>
-<a class="node soon" href="#experience-two"><div class="node-media"><span class="glyph">✦</span><small>IMAGE SLOT 08</small></div><div class="node-kicker">08 / EXPERIENCE 02</div><h2>LIVE EXPERIENCE TWO</h2><p>A second experience beyond the screen.</p><span class="status">UPCOMING</span></a>
-<a class="node soon" href="#collaborations"><div class="node-media"><span class="glyph">♛</span><small>IMAGE SLOT 09</small></div><div class="node-kicker">09 / PARTNERSHIPS</div><h2>CELEBRITY COLLABS</h2><p>Creative collaborations with well-known personalities.</p><span class="status">IN THE WORKS</span></a>
-<a class="node soon" href="#application"><div class="node-media"><span class="glyph">▤</span><small>IMAGE SLOT 10</small></div><div class="node-kicker">10 / DIGITAL</div><h2>SPANKY APPLICATION</h2><p>The Bank of Spanky experience in your pocket.</p><span class="status">PLANNED</span></a>
-<a class="node soon" href="https://shopelevateworld-hash.github.io/spanky-life/"><div class="node-media"><span class="glyph">⌂</span><small>IMAGE SLOT 11</small></div><div class="node-kicker">11 / GAME WORLD</div><h2>SPANKY LIFE</h2><p>Build your city. Make moves. Play the Spanky way.</p><span class="status">EXPLORE PROJECT ↗</span></a>
-<a class="node soon" href="https://shopelevateworld-hash.github.io/spanky-community-command-center/"><div class="node-media"><span class="glyph">⌘</span><small>IMAGE SLOT 12</small></div><div class="node-kicker">12 / COMMUNITY</div><h2>SPANKY COMMAND CENTER</h2><p>The members' room and community operations hub.</p><span class="status">MEMBER HUB ↗</span></a>
-<a class="node soon" href="./whitepaper-simple.html"><div class="node-media"><span class="glyph">◈</span><small>IMAGE SLOT 13</small></div><div class="node-kicker">13 / THE VISION</div><h2>THE WHITEPAPER</h2><p>The ideas and principles behind the ecosystem.</p><span class="status">READ THE VISION ↗</span></a>
-<a class="node soon" href="./quiz.html"><div class="node-media"><span class="glyph">?</span><small>IMAGE SLOT 14</small></div><div class="node-kicker">14 / KNOWLEDGE</div><h2>THE SPANKY QUIZ</h2><p>Test your knowledge of the Bank of Spanky universe.</p><span class="status">TAKE THE QUIZ ↗</span></a>
+<a id="experience-one" class="node soon" href="#experience-one"><div class="node-media"><span class="glyph">⌖</span><small>IMAGE SLOT 07</small></div><div class="node-kicker">07 / EXPERIENCE 01</div><h2>LIVE EXPERIENCE ONE</h2><p>A real-world Spanky experience.</p><span class="status">UPCOMING</span></a>
+<a id="experience-two" class="node soon" href="#experience-two"><div class="node-media"><span class="glyph">✦</span><small>IMAGE SLOT 08</small></div><div class="node-kicker">08 / EXPERIENCE 02</div><h2>LIVE EXPERIENCE TWO</h2><p>A second experience beyond the screen.</p><span class="status">UPCOMING</span></a>
+<a id="collaborations" class="node soon" href="#collaborations"><div class="node-media"><span class="glyph">♛</span><small>IMAGE SLOT 09</small></div><div class="node-kicker">09 / PARTNERSHIPS</div><h2>CELEBRITY COLLABS</h2><p>Creative collaborations with well-known personalities.</p><span class="status">IN THE WORKS</span></a>
+<a id="application" class="node soon" href="#application"><div class="node-media"><span class="glyph">▤</span><small>IMAGE SLOT 10</small></div><div class="node-kicker">10 / DIGITAL</div><h2>SPANKY APPLICATION</h2><p>The Bank of Spanky experience in your pocket.</p><span class="status">PLANNED</span></a>
+<a id="spanky-life" class="node soon" href="https://shopelevateworld-hash.github.io/spanky-life/"><div class="node-media"><span class="glyph">⌂</span><small>IMAGE SLOT 11</small></div><div class="node-kicker">11 / GAME WORLD</div><h2>SPANKY LIFE</h2><p>Build your city. Make moves. Play the Spanky way.</p><span class="status">EXPLORE PROJECT ↗</span></a>
+<a id="command-center" class="node soon" href="https://shopelevateworld-hash.github.io/spanky-community-command-center/"><div class="node-media"><span class="glyph">⌘</span><small>IMAGE SLOT 12</small></div><div class="node-kicker">12 / COMMUNITY</div><h2>SPANKY COMMAND CENTER</h2><p>The members' room and community operations hub.</p><span class="status">MEMBER HUB ↗</span></a>
+<a id="whitepaper" class="node soon" href="./whitepaper-simple.html"><div class="node-media"><span class="glyph">◈</span><small>IMAGE SLOT 13</small></div><div class="node-kicker">13 / THE VISION</div><h2>THE WHITEPAPER</h2><p>The ideas and principles behind the ecosystem.</p><span class="status">READ THE VISION ↗</span></a>
+<a id="spanky-quiz" class="node soon" href="./quiz.html"><div class="node-media"><span class="glyph">?</span><small>IMAGE SLOT 14</small></div><div class="node-kicker">14 / KNOWLEDGE</div><h2>THE SPANKY QUIZ</h2><p>Test your knowledge of the Bank of Spanky universe.</p><span class="status">TAKE THE QUIZ ↗</span></a>
 </div>
 </section>
 </main>
+<script>
+(function(){
+  const banner=document.getElementById('next-chapter-banner');
+  const trigger=document.getElementById('unlock-next-chapter');
+  const chapter=document.getElementById('future');
+  if(trigger&&banner&&chapter){
+    trigger.addEventListener('click',function(){
+      const opening=!chapter.classList.contains('is-open');
+      banner.setAttribute('aria-expanded',String(opening));
+      trigger.setAttribute('aria-expanded',String(opening));
+      chapter.classList.toggle('is-open',opening);
+      chapter.setAttribute('aria-hidden',String(!opening));
+      if(opening){
+        window.setTimeout(function(){chapter.scrollIntoView({behavior:'smooth',block:'start'});},100);
+        chapter.querySelectorAll('.extra-grid .node').forEach(function(card,index){
+          window.setTimeout(function(){card.classList.add('revealed');},140+index*95);
+        });
+      }else{
+        chapter.querySelectorAll('.extra-grid .node').forEach(function(card){card.classList.remove('revealed');});
+      }
+    });
+  }
+  const revealTargets=document.querySelectorAll('.map-grid > .node, .vault-core, .map-label');
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target);}
+      });
+    },{threshold:.12});
+    revealTargets.forEach(function(el){el.classList.add('scroll-reveal');observer.observe(el);});
+  }else{revealTargets.forEach(function(el){el.classList.add('revealed');});}
+})();
+</script>
 <footer class="footer">BANK OF SPANKY &nbsp; • &nbsp; <b>THE UNIVERSE IS UNDER CONSTRUCTION</b> &nbsp; • &nbsp; BUILT DIFFERENT.</footer>
 </body>
 </html>
