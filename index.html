@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#06130e">
-<meta name="description" content="Welcome to the Bank of Spanky. Enter the Vault and explore the universe.">
+<meta name="description" content="Welcome to the Bank of Spanky. Connect Phantom and preview the Vault holder access flow.">
 <title>WELCOME TO THE BANK OF SPANKY</title>
 <link rel="icon" type="image/png" href="./assets/images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,14 +24,22 @@
 .kicker:after{transform:rotate(180deg)}
 h1{font-family:'Cormorant Garamond',serif;font-size:clamp(48px,8.2vw,100px);font-weight:500;letter-spacing:.015em;line-height:.94;margin:0 auto 22px;text-shadow:0 5px 45px rgba(0,0,0,.55)}
 h1 span{display:block;color:var(--gold-light);font-weight:600}
-.sub{font-size:clamp(10px,1.3vw,12px);letter-spacing:.28em;color:rgba(238,232,216,.55);text-transform:uppercase;margin:0 0 42px}
-.enter{display:inline-flex;align-items:center;justify-content:center;gap:18px;min-width:248px;padding:19px 30px;border:1px solid rgba(130,239,177,.75);border-radius:4px;background:linear-gradient(180deg,#268957,#12633d);color:#f4fff7;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.22em;box-shadow:0 0 0 5px rgba(55,169,107,.07),0 12px 45px rgba(15,130,75,.25),inset 0 1px 0 rgba(255,255,255,.22);transition:transform .25s,box-shadow .25s,filter .25s}
-.enter:hover{transform:translateY(-3px);filter:brightness(1.13);box-shadow:0 0 0 7px rgba(55,169,107,.09),0 18px 55px rgba(15,160,88,.34),inset 0 1px 0 rgba(255,255,255,.25)}
-.enter span{font-size:17px;line-height:10px;color:#bfffd8}
+.sub{font-size:clamp(10px,1.3vw,12px);letter-spacing:.28em;color:rgba(238,232,216,.55);text-transform:uppercase;margin:0 0 26px}
+.demo-note{display:inline-flex;align-items:center;gap:8px;margin:0 auto 20px;padding:8px 12px;border:1px solid rgba(214,182,107,.38);border-radius:3px;color:#e8cf91;background:rgba(214,182,107,.07);font-size:9px;font-weight:700;letter-spacing:.16em}
+.demo-note:before{content:"";width:6px;height:6px;border-radius:50%;background:#e8bd58;box-shadow:0 0 10px #e8bd58}
+.actions{display:flex;flex-direction:column;align-items:center;gap:13px}
+.connect{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-width:270px;padding:17px 26px;border:1px solid rgba(190,155,255,.8);border-radius:5px;background:linear-gradient(180deg,#7650c8,#542e9c);color:#fff;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.16em;box-shadow:0 0 0 5px rgba(126,86,210,.09),0 12px 42px rgba(87,49,159,.3),inset 0 1px 0 rgba(255,255,255,.2);cursor:pointer;transition:transform .25s,filter .25s}
+.connect:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.phantom-mark{width:19px;height:19px;display:block}
+.status{width:min(480px,100%);min-height:20px;margin:2px auto 0;color:#d9d2c3;font-size:11px;line-height:1.6;overflow-wrap:anywhere}
+.vault-link{display:none;align-items:center;justify-content:center;gap:14px;min-width:248px;padding:17px 28px;border:1px solid rgba(130,239,177,.75);border-radius:4px;background:linear-gradient(180deg,#268957,#12633d);color:#f4fff7;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.19em;box-shadow:0 0 0 5px rgba(55,169,107,.07),0 12px 45px rgba(15,130,75,.25);transition:transform .25s,filter .25s}
+.vault-link:hover{transform:translateY(-3px);filter:brightness(1.13)}
+.vault-link.visible{display:inline-flex}
+.wallet-address{color:var(--gold-light);font-size:10px;letter-spacing:.08em}
 .foot{position:absolute;bottom:25px;left:20px;right:20px;text-align:center;color:rgba(214,182,107,.42);font-size:9px;letter-spacing:.25em}
 @keyframes arrive{from{opacity:0;transform:translateY(18px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
-@media(max-width:600px){.stage:before{inset:4%}.stage:after{inset:10%}.brand{margin-bottom:27px}.sub{letter-spacing:.16em;margin-bottom:34px}.enter{width:min(100%,300px)}.foot{font-size:8px;letter-spacing:.15em}}
-@media(prefers-reduced-motion:reduce){.content{animation:none}.enter{transition:none}}
+@media(max-width:600px){.stage:before{inset:4%}.stage:after{inset:10%}.brand{margin-bottom:27px}.sub{letter-spacing:.16em;margin-bottom:22px}.connect,.vault-link{width:min(100%,300px)}.foot{font-size:8px;letter-spacing:.15em}}
+@media(prefers-reduced-motion:reduce){.content{animation:none}.connect,.vault-link{transition:none}}
 </style>
 </head>
 <body>
@@ -42,9 +50,48 @@ h1 span{display:block;color:var(--gold-light);font-weight:600}
 <p class="kicker">A DIFFERENT KIND OF INSTITUTION</p>
 <h1 id="welcome-title">WELCOME TO THE <span>BANK OF SPANKY</span></h1>
 <p class="sub">The universe starts behind the doors.</p>
-<a class="enter" href="./vault.html">GET INTO THE VAULT <span aria-hidden="true">↗</span></a>
+<p class="demo-note">DEMO MODE · NFT OWNERSHIP CHECK IS SIMULATED</p>
+<div class="actions">
+<button class="connect" id="connect-wallet" type="button">
+<svg class="phantom-mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.1 17.4c0-5.9 4.1-11.1 9.7-11.1 5.3 0 8.4 4.1 8.4 9.2 0 2.3-1.2 4.1-3.1 4.1-1 0-1.7-.5-2-1.4-.7 1-1.8 1.5-3.1 1.5-1.1 0-2-.4-2.6-1.2-.7.8-1.6 1.2-2.7 1.2-2.8 0-4.6-1.8-4.6-4.3Zm7.1-4.7c-.8 0-1.4.8-1.4 1.8s.6 1.8 1.4 1.8 1.4-.8 1.4-1.8-.6-1.8-1.4-1.8Zm5.5 0c-.8 0-1.4.8-1.4 1.8s.6 1.8 1.4 1.8 1.4-.8 1.4-1.8-.6-1.8-1.4-1.8Z"/></svg>
+CONNECT PHANTOM
+</button>
+<p class="status" id="wallet-status" role="status" aria-live="polite">Connect your own Phantom wallet to preview the member access experience.</p>
+<a class="vault-link" id="vault-link" href="./vault.html">ENTER THE VAULT <span aria-hidden="true">↗</span></a>
+</div>
 </section>
 <div class="foot">BANK OF SPANKY · PRIVATE UNIVERSE · EST. INTERNET ERA</div>
 </main>
+<script>
+(() => {
+  const button = document.getElementById('connect-wallet');
+  const status = document.getElementById('wallet-status');
+  const vaultLink = document.getElementById('vault-link');
+  const shortAddress = address => address.slice(0, 4) + '…' + address.slice(-4);
+
+  button.addEventListener('click', async () => {
+    const provider = window.phantom?.solana || (window.solana?.isPhantom ? window.solana : null);
+    if (!provider) {
+      status.textContent = 'Phantom was not detected. Install the Phantom browser wallet, then return to try the demo.';
+      return;
+    }
+    button.disabled = true;
+    button.style.opacity = '.7';
+    status.textContent = 'Waiting for Phantom wallet approval…';
+    try {
+      const response = await provider.connect();
+      const address = response.publicKey?.toString() || provider.publicKey?.toString();
+      if (!address) throw new Error('Wallet address was not returned.');
+      status.innerHTML = '<span class="wallet-address">CONNECTED · ' + shortAddress(address) + '</span><br>DEMO RESULT: simulated NYM holder approval. NFT ownership has NOT been checked.';
+      vaultLink.classList.add('visible');
+      button.textContent = 'PHANTOM CONNECTED';
+    } catch (error) {
+      status.textContent = error?.code === 4001 ? 'Connection request was cancelled in Phantom.' : 'Could not connect to Phantom. Please try again.';
+      button.disabled = false;
+      button.style.opacity = '1';
+    }
+  });
+})();
+</script>
 </body>
 </html>
