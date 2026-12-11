@@ -1,132 +1,50 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080706">
-  <meta name="description" content="The Bank of Spanky Not Your Money NFT collection. The door only opens if you hold.">
-  <title>NOT YOUR MONEY — BANK OF SPANKY</title>
-  <link rel="icon" type="image/png" href="assets/images/logo.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=8">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#06130e">
+<meta name="description" content="Welcome to the Bank of Spanky. Enter the Vault and explore the universe.">
+<title>WELCOME TO THE BANK OF SPANKY</title>
+<link rel="icon" type="image/png" href="./assets/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--gold:#d6b66b;--gold-light:#f1dda2;--green:#2c9b65;--green-light:#55d58d;--ink:#050907}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--ink);color:#f4f0e5}body{font-family:'DM Sans',sans-serif;overflow:hidden}
+.stage{position:relative;isolation:isolate;display:grid;min-height:100svh;place-items:center;padding:32px 22px;background:radial-gradient(ellipse at 50% 48%,rgba(20,76,49,.42),transparent 34%),radial-gradient(ellipse at 50% 100%,rgba(13,45,31,.38),transparent 55%),linear-gradient(145deg,#030705 0%,#091710 48%,#030705 100%)}
+.stage:before,.stage:after{content:"";position:absolute;z-index:-1;inset:7%;border:1px solid rgba(214,182,107,.12);border-radius:50%;transform:scaleX(1.2);box-shadow:0 0 100px rgba(40,151,94,.06),inset 0 0 100px rgba(40,151,94,.04)}
+.stage:after{inset:13%;border-color:rgba(214,182,107,.08);transform:scaleX(1.42)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.17'/%3E%3C/svg%3E")}
+.content{width:min(900px,100%);text-align:center;position:relative;z-index:1;animation:arrive 1.2s cubic-bezier(.2,.7,.2,1) both}
+.brand{width:clamp(76px,10vw,116px);height:clamp(76px,10vw,116px);object-fit:contain;filter:drop-shadow(0 0 22px rgba(214,182,107,.24));margin:0 auto 34px}
+.kicker{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);font-size:10px;letter-spacing:.34em;font-weight:600;text-transform:uppercase;margin:0 0 25px}
+.kicker:before,.kicker:after{content:"";height:1px;width:42px;background:linear-gradient(90deg,transparent,var(--gold))}
+.kicker:after{transform:rotate(180deg)}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(48px,8.2vw,100px);font-weight:500;letter-spacing:.015em;line-height:.94;margin:0 auto 22px;text-shadow:0 5px 45px rgba(0,0,0,.55)}
+h1 span{display:block;color:var(--gold-light);font-weight:600}
+.sub{font-size:clamp(10px,1.3vw,12px);letter-spacing:.28em;color:rgba(238,232,216,.55);text-transform:uppercase;margin:0 0 42px}
+.enter{display:inline-flex;align-items:center;justify-content:center;gap:18px;min-width:248px;padding:19px 30px;border:1px solid rgba(130,239,177,.75);border-radius:4px;background:linear-gradient(180deg,#268957,#12633d);color:#f4fff7;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.22em;box-shadow:0 0 0 5px rgba(55,169,107,.07),0 12px 45px rgba(15,130,75,.25),inset 0 1px 0 rgba(255,255,255,.22);transition:transform .25s,box-shadow .25s,filter .25s}
+.enter:hover{transform:translateY(-3px);filter:brightness(1.13);box-shadow:0 0 0 7px rgba(55,169,107,.09),0 18px 55px rgba(15,160,88,.34),inset 0 1px 0 rgba(255,255,255,.25)}
+.enter span{font-size:17px;line-height:10px;color:#bfffd8}
+.foot{position:absolute;bottom:25px;left:20px;right:20px;text-align:center;color:rgba(214,182,107,.42);font-size:9px;letter-spacing:.25em}
+@keyframes arrive{from{opacity:0;transform:translateY(18px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@media(max-width:600px){.stage:before{inset:4%}.stage:after{inset:10%}.brand{margin-bottom:27px}.sub{letter-spacing:.16em;margin-bottom:34px}.enter{width:min(100%,300px)}.foot{font-size:8px;letter-spacing:.15em}}
+@media(prefers-reduced-motion:reduce){.content{animation:none}.enter{transition:none}}
+</style>
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
-  <header class="header">
-    <a class="brand" href="#top" aria-label="Bank of Spanky home">
-      <img src="./assets/images/logo.png" alt="">
-      <span><small>BANK OF</small><b>SPANKY</b></span>
-    </a>
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav" aria-label="Main navigation">
-      <a class="nav-nfts" href="./nfts.html">NFTs</a><a href="#inside">Inside the bank</a><a href="#departments">Departments</a><a href="./quiz.html">The Spanky Test</a><a href="#deads">DEADS community</a><a class="nav-store" href="./store.html">Shop merch ↗</a>
-      <a class="nav-mint" href="https://gravemint.io/mint/2nw995" target="_blank" rel="noopener noreferrer">Mint on Gravemint ↗</a>
-    </nav>
-  </header>
-
-  <main id="top">
-    <section class="hero" id="collection">
-      <div class="hero-kicker"><i></i> THE OFFICIAL BOS DIGITAL COLLECTIBLES <i></i></div>
-      <div class="hero-art-wrap">
-        <div class="art-aura"></div>
-        <img class="hero-art" src="./assets/images/NFT%20Bank%20of%20Spanky.png" alt="Three Not Your Money NFT characters from BANK OF SPANKY" fetchpriority="high" decoding="async">
-        <span class="art-stamp stamp-left">THE BOS CREW</span>
-        <span class="art-stamp stamp-right">EST. INTERNET ERA</span>
-      </div>
-      <div class="hero-copy">
-        <p class="eyebrow">NOT YOUR MONEY / THE MEMBERSHIP KEY</p>
-        <h1>The door only opens<br>if you <em>hold.</em></h1>
-        <p class="welcome">WELCOME TO THE BANK.</p>
-        <p class="hero-description">Real alpha, private rooms, and zero hopium.<br>Mint your key and step inside.</p>
-        <a class="gold-button" href="https://gravemint.io/mint/2nw995" target="_blank" rel="noopener noreferrer">MINT NOW <span>↗</span></a>
-        <p class="powered">MINT · COLLECT · OWN <span>—</span> POWERED BY GRAVEMINT</p>
-      </div>
-
-      <div class="mint-panel" aria-label="Not Your Money mint snapshot">
-        <div class="panel-heading"><span>NOT YOUR MONEY / MINT SNAPSHOT</span><span class="snapshot-label"><i></i> COLLECTION FIGURES</span></div>
-        <div class="stats">
-          <div class="stat"><strong>85 <small>/ 1103</small></strong><span>MINTED</span></div>
-          <div class="stat"><strong>8.0<small>%</small></strong><span>PROGRESS</span></div>
-          <div class="stat"><strong>0.200 <small>SOL</small></strong><span>MINT PRICE</span></div>
-          <div class="stat"><strong>5.00<small>%</small></strong><span>ROYALTY</span></div>
-        </div>
-        <div class="progress-label"><span>MINTING PROGRESS</span><b>8.0%</b></div>
-        <div class="progress-track" role="progressbar" aria-label="Minting progress snapshot" aria-valuemin="0" aria-valuemax="100" aria-valuenow="8"><span></span></div>
-        <div class="panel-foot"><span>A SEAT AT THE TABLE STARTS WITH A MINT.</span><span>85 / 1103</span></div>
-      </div>
-      <div class="hero-bottomline"><span>VOL. 001</span><span>THE NOT YOUR MONEY COLLECTION</span><span>PRIVATE ACCESS · PUBLIC NONSENSE</span></div>
-    </section>
-
-    <section class="promo-film" id="promo-film" aria-labelledby="promo-film-title">
-      <div class="promo-film-inner">
-        <p class="promo-kicker"><span></span> BANK OF SPANKY PRESENTS <span></span></p>
-        <h2 id="promo-film-title">NOT YOUR MONEY <em>/ THE OFFICIAL PROMO</em></h2>
-        <div class="promo-video-frame">
-          <video class="promo-video" controls playsinline preload="metadata" poster="./assets/images/NFT%20Bank%20of%20Spanky.png">
-            <source src="https://raw.githubusercontent.com/shopelevateworld-hash/bank-of-spanky/main/assets/VIDEOS/VIDEO%20NOT%20YOUR%20MONEY.mp4" type="video/mp4">
-            Your browser does not support HTML video.
-          </video>
-        </div>
-        <p class="promo-caption">THE NOT YOUR MONEY COLLECTION · MINT YOUR KEY ON GRAVEMINT</p>
-        <a class="promo-mint-link" href="https://gravemint.io/mint/2nw995" target="_blank" rel="noopener noreferrer">EXPLORE THE COLLECTION <span>↗</span></a>
-      </div>
-    </section>
-
-    <section class="intro section" id="inside">
-      <div class="section-mark">BOS <span>✳</span> PRIVATE INSTITUTION</div>
-      <p class="eyebrow">YOUR KEY TO THE INSTITUTION</p>
-      <h2>Not just a collectible.<br><em>A way inside.</em></h2>
-      <p class="intro-text">The Bank is built for the culture-makers, the curious, and the chronically online. Hold your key, find your people, and see what happens behind the doors.</p>
-      <a class="text-link" href="https://gravemint.io/mint/2nw995" target="_blank" rel="noopener noreferrer">SECURE YOUR KEY <span>↗</span></a>
-    </section>
-
-
-    <section class="deads-community" id="deads">
-      <div class="deads-orbit deads-orbit-one" aria-hidden="true"></div>
-      <div class="deads-orbit deads-orbit-two" aria-hidden="true"></div>
-      <div class="deads-inner">
-        <div class="deads-copy">
-          <p class="deads-kicker"><span></span> THE BANK OF SPANKY COMMUNITY <span></span></p>
-          <p class="deads-overline">YOUR PEOPLE. YOUR SERVER. YOUR REWARDS.</p>
-          <h2>JOIN THE CREW.<br><em>EARN DEADS.</em></h2>
-          <p class="deads-description">Step into the official BANK OF SPANKY Discord. Connect with the community, take part in the conversation and get involved in the activities that make the Bank move.</p>
-          <a class="deads-button" href="https://discord.com/invite/kP3ekvYs7V" target="_blank" rel="noopener noreferrer">JOIN THE DISCORD <span>↗</span></a>
-          <p class="deads-footnote">DEADS — THE CURRENCY OF THE GRAVEMEMT COMMUNITY.</p>
-        </div>
-        <div class="deads-token">
-          <a class="deads-token-link" href="https://www.solanadeads.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Solana DEADS">
-            <img class="deads-token-image" src="https://raw.githubusercontent.com/shopelevateworld-hash/bank-of-spanky/main/assets/images/SOLANA%20DEADs%20coin.png" alt="DEADS token coin">
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="departments section" id="departments">
-      <div class="section-heading">
-        <div><p class="eyebrow">THE ORGANIZATION / 001—004</p><h2>Inside the <em>institution.</em></h2></div>
-        <p>A highly unofficial institution for internet culture, creative chaos, and people who know the timeline never sleeps.</p>
-      </div>
-      <div class="department-grid">
-        <article class="department-card"><span class="card-no">01 / MARKETS</span><div class="card-symbol">♜</div><h3>Spanky Markets</h3><p>Charts, chaos, market psychology and the beautiful art of buying the top.</p></article>
-        <article class="department-card"><span class="card-no">02 / MEMES</span><div class="card-symbol">⌁</div><h3>Spanky Memes</h3><p>Internet humor for people who have seen too much and logged on anyway.</p></article>
-        <article class="department-card"><span class="card-no">03 / STUDIOS</span><div class="card-symbol">✳</div><h3>Spanky Studios</h3><p>AI characters, visual experiments and cinematic nonsense.</p></article>
-        <article class="department-card"><span class="card-no">04 / AFTER HOURS</span><div class="card-symbol">☾</div><h3>After Hours</h3><p>Degen lifestyle, late-night decisions and questionable screenshots.</p></article>
-      </div>
-    </section>
-
-    <section class="closing">
-      <div class="closing-seal"><img src="./assets/images/logo.png" alt="BANK OF SPANKY seal"></div>
-      <p class="eyebrow">THE BANK IS OPEN</p>
-      <h2>Hold your key.<br><em>Enter the bank.</em></h2>
-      <p>Real alpha. Private rooms. Zero hopium.</p>
-      <a class="gold-button" href="https://gravemint.io/mint/2nw995" target="_blank" rel="noopener noreferrer">MINT YOUR NFT <span>↗</span></a>
-      <small>Minting takes place on Gravemint. Check the mint page for current availability, network and transaction costs.</small>
-    </section>
-  </main>
-
-  <footer class="footer"><a class="footer-brand" href="#top">BANK OF <b>SPANKY</b></a><span>© <span id="year"></span> BANK OF SPANKY. ALL NONSENSE RESERVED.</span><a href="#top">BACK TO TOP ↑</a></footer>
-  <script src="./script.js?v=4"></script>
+<main class="stage">
+<div class="grain" aria-hidden="true"></div>
+<section class="content" aria-labelledby="welcome-title">
+<img class="brand" src="./assets/images/logo.png" alt="Bank of Spanky">
+<p class="kicker">A DIFFERENT KIND OF INSTITUTION</p>
+<h1 id="welcome-title">WELCOME TO THE <span>BANK OF SPANKY</span></h1>
+<p class="sub">The universe starts behind the doors.</p>
+<a class="enter" href="./vault.html">GET INTO THE VAULT <span aria-hidden="true">↗</span></a>
+</section>
+<div class="foot">BANK OF SPANKY · PRIVATE UNIVERSE · EST. INTERNET ERA</div>
+</main>
 </body>
 </html>
