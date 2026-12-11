@@ -82,9 +82,10 @@ CONNECT PHANTOM
       const response = await provider.connect();
       const address = response.publicKey?.toString() || provider.publicKey?.toString();
       if (!address) throw new Error('Wallet address was not returned.');
-      status.innerHTML = '<span class="wallet-address">CONNECTED · ' + shortAddress(address) + '</span><br>DEMO RESULT: simulated NYM holder approval. NFT ownership has NOT been checked.';
-      vaultLink.classList.add('visible');
-      button.textContent = 'PHANTOM CONNECTED';
+      status.innerHTML = '<span class="wallet-address">✓ PHANTOM SUCCESSFULLY CONNECTED · ' + shortAddress(address) + '</span><br>Demo access approved. NFT ownership has NOT been checked.<br>Taking you to the Vault…';
+      button.textContent = 'CONNECTED · ENTERING VAULT';
+      button.style.opacity = '1';
+      setTimeout(() => { window.location.href = './vault.html'; }, 1800);
     } catch (error) {
       status.textContent = error?.code === 4001 ? 'Connection request was cancelled in Phantom.' : 'Could not connect to Phantom. Please try again.';
       button.disabled = false;
