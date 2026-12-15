@@ -580,6 +580,39 @@ $('queueSelectAll').addEventListener('change',e=>{document.querySelectorAll('#we
 $('weekCards').addEventListener('change',e=>{if(e.target.classList.contains('queue-select-item'))updateQueueSelection();});
 $('queueDeleteSelected').onclick=()=>deleteQueueTweets([...document.querySelectorAll('#weekCards .queue-select-item:checked')].map(c=>c.value));
 document.addEventListener('click',handleClick);
+
+const IG_STORAGE_KEY='bos_instagram_editorial_drafts_v1';
+let igPosts=[];
+try{igPosts=JSON.parse(localStorage.getItem(IG_STORAGE_KEY)||'[]');if(!Array.isArray(igPosts))igPosts=[]}catch(e){igPosts=[]}
+function saveIGPosts(){localStorage.setItem(IG_STORAGE_KEY,JSON.stringify(igPosts));renderIGPosts();$('igSaveStatus').textContent='Saved locally in this browser · '+igPosts.length+' Instagram item(s).'}
+function resetIGForm(){ $('igForm').reset();$('igPostId').value='';$('igDate').value=isoDate(new Date());$('igSaveStatus').textContent='New Instagram draft. X content and X planner records are kept separate.'}
+function renderIGPosts(){
+ const root=$('igPosts');if(!root)return;
+ const filter=$('igFilter')?.value||'';
+ const rows=igPosts.filter(p=>!filter||p.status===filter).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+ if(!rows.length){root.innerHTML='<div class="empty-state">No matching Instagram drafts. Create a new concept above.</div>';return}
+ root.innerHTML=rows.map(p=>'<article class="ig-post"><div class="tweet-top"><span class="ig-tag">'+esc(p.pillar||'Instagram')+'</span><span class="ig-tag">'+esc(p.format||'Post')+'</span><span class="status">'+esc(p.status||'Idea')+'</span></div><h3 style="font:600 22px var(--serif);color:#e5f2ff;margin:6px 0">'+esc(p.concept||'Untitled Instagram concept')+'</h3><div class="ig-post-meta"><span>'+esc(p.date||'No date')+'</span><span>@thebankofspanky</span></div><p>'+esc(p.caption||'No caption added yet.')+'</p>'+(p.visual?'<details style="color:#a9c5df;font-size:11px"><summary style="cursor:pointer;color:#a9d7ff">Visual direction</summary><p>'+esc(p.visual)+'</p></details>':'')+(p.cta?'<div class="ig-post-meta">CTA: '+esc(p.cta)+'</div>':'')+'<div class="ig-actions"><button class="btn ig-btn small" data-ig-edit="'+esc(p.id)+'">Edit</button><button class="btn ig-btn small" data-ig-copy="'+esc(p.id)+'">Copy caption</button><button class="btn ig-btn small" data-ig-visual="'+esc(p.id)+'">Copy visual brief</button><button class="btn danger small" data-ig-delete="'+esc(p.id)+'">Delete</button></div></article>').join('');
+}
+$('igForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const idv=$('igPostId').value||('ig_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,7));
+ const item={id:idv,date:$('igDate').value,pillar:$('igPillar').value,format:$('igFormat').value,status:$('igStatus').value,concept:$('igConcept').value.trim(),caption:$('igCaption').value.trim(),visual:$('igVisual').value.trim(),cta:$('igCTA').value.trim(),updatedAt:new Date().toISOString()};
+ if(!item.concept&&!item.caption&&!item.visual){alert('Add a concept, caption or visual direction before saving.');return}
+ const index=igPosts.findIndex(p=>p.id===idv);if(index>=0)igPosts[index]=item;else igPosts.unshift(item);
+ saveIGPosts();resetIGForm();
+});
+$('igReset').onclick=resetIGForm;
+$('igFilter').onchange=renderIGPosts;
+$('igExport').onclick=()=>{const blob=new Blob([JSON.stringify({brand:'BANK OF SPANKY',channel:'Instagram',exportedAt:new Date().toISOString(),posts:igPosts},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='bank-of-spanky-instagram-drafts-'+isoDate(new Date())+'.json';a.click();URL.revokeObjectURL(a.href)};
+$('igPosts').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ const p=igPosts.find(x=>x.id===b.dataset.igEdit||x.id===b.dataset.igCopy||x.id===b.dataset.igVisual||x.id===b.dataset.igDelete);if(!p)return;
+ if(b.dataset.igEdit){$('igPostId').value=p.id;$('igDate').value=p.date||'';$('igPillar').value=p.pillar||'SPANKY Fashion House';$('igFormat').value=p.format||'Reel · 9:16';$('igStatus').value=p.status||'Idea';$('igConcept').value=p.concept||'';$('igCaption').value=p.caption||'';$('igVisual').value=p.visual||'';$('igCTA').value=p.cta||'';$('igSaveStatus').textContent='Editing saved Instagram draft.';$('igForm').scrollIntoView({behavior:'smooth',block:'start'});return}
+ if(b.dataset.igCopy){navigator.clipboard.writeText(p.caption||'').then(()=>$('igSaveStatus').textContent='Caption copied.').catch(()=>$('igSaveStatus').textContent='Clipboard unavailable — select and copy the caption manually.');return}
+ if(b.dataset.igVisual){navigator.clipboard.writeText(p.visual||'').then(()=>$('igSaveStatus').textContent='Visual brief copied.').catch(()=>$('igSaveStatus').textContent='Clipboard unavailable — select and copy the visual brief manually.');return}
+ if(b.dataset.igDelete&&confirm('Delete this Instagram draft from this browser?')){igPosts=igPosts.filter(x=>x.id!==p.id);saveIGPosts()}
+});
+
 load();importDec9To20Plan();enrichDec9To20VisualPrompts();$('timezoneSelect').value=cadence.timeZone||'Europe/Lisbon';fillCats();render();$('categoryLegend').innerHTML=CATS.map(c=>'<span style="color:'+catColor(c)+';border-color:'+catColor(c)+'">'+esc(c)+'</span>').join('');
 })();
 </script>
