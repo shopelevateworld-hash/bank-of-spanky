@@ -23,6 +23,24 @@
 #gmCheosView .toolbar .btn{min-height:38px}
 @media(max-width:700px){#gmCheosView .formgrid{grid-template-columns:1fr}#gmCheosView .formgroup.full{grid-column:auto}#gmCheosView textarea{min-height:340px}}
 
+/* INSTAGRAM WEEKLY EXECUTION PLANNER */
+#instagramScheduleView .ig-panel{background:linear-gradient(145deg,#06182e 0%,#0b2a4c 58%,#07182d 100%);border:1px solid rgba(92,166,235,.42);box-shadow:0 14px 38px rgba(0,0,0,.22)}
+#instagramScheduleView h2,#instagramScheduleView h3{color:#e5f2ff}
+#instagramScheduleView .ig-muted{color:#a9c5df}
+#instagramScheduleView .ig-field{background:#061326;color:#edf6ff;border:1px solid rgba(112,180,239,.38);padding:9px;border-radius:3px}
+#instagramScheduleView .ig-btn{background:#12365a;border:1px solid #4b91ce;color:#e7f4ff}
+#instagramScheduleView .ig-btn.primary{background:linear-gradient(135deg,#9bd2ff,#397ebc);color:#06172a;border-color:#b4e0ff}
+.ig-week-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ig-week-day{background:rgba(4,17,33,.8);border:1px solid rgba(103,173,235,.28);padding:14px;min-width:0}
+.ig-week-day.done{border-color:#5cae8a;box-shadow:inset 3px 0 #5cae8a}
+.ig-week-day-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:9px}
+.ig-week-day h3{font:600 22px var(--serif);margin:2px 0}
+.ig-week-day p{font-size:11px;line-height:1.65;color:#a9c5df;margin:7px 0}
+.ig-week-task{display:flex;gap:8px;align-items:flex-start;color:#dcecff;font-size:11px;line-height:1.55;padding:7px 0;border-top:1px solid rgba(103,173,235,.14)}
+.ig-week-task input{accent-color:#65b4f0;margin-top:2px}
+.ig-week-progress{height:8px;background:#102a45;border-radius:8px;overflow:hidden}
+.ig-week-progress span{display:block;height:100%;background:linear-gradient(90deg,#4c91ce,#9bd2ff);width:0}
+@media(max-width:700px){.ig-week-grid{grid-template-columns:1fr}}
 /* INSTAGRAM STUDIO — separate blue editorial workspace */
 .instagram-tab{color:#9fc9f2!important;border-color:rgba(83,153,224,.45)!important}
 .instagram-tab.active{color:#d7ebff!important;border-color:#69b4ff!important}
@@ -58,7 +76,7 @@
 <div class="notice"><b>Planner save location:</b> drafts remain saved in this browser. Connect community publishing to mirror approved and published tweets to SPANKY X COMMANDER. Changes to the member-visible feed trigger a live update notification. Export backups regularly.</div>
 <section class="panel strategy-banner" style="margin-bottom:16px"><div class="panel-head"><div><div class="eyebrow">PERMANENT EDITORIAL GUIDE / BANK OF SPANKY</div><h2 style="font:600 27px var(--serif);margin:5px 0">BANK SWAGGER × MONETARY IDEAS × CRYPTO CULTURE × COMMUNITY.</h2><p>Our X feed should entertain, challenge assumptions, explain the vision and turn attention into informed participation.</p></div><a class="btn small" id="strategyJumpTop" href="https://github.com/shopelevateworld-hash/bank-of-spanky/blob/main/docs/BANK-OF-SPANKY-MARKETING-STRATEGY-DEGEN-MODE.md" target="_blank" rel="noopener noreferrer">Read full marketing strategy ↗</a></div><div class="strategy-guide"><div><b>OVERALL STRATEGY</b><p>Build a recognizable, rebellious financial-culture brand. Lead with memorable voice, explain the system we question, show what BANK OF SPANKY is building, then invite people to explore the community, vault and merch.</p></div><div><b>CORE THEMES</b><p>THE BANK · THE SYSTEM · BLOCKCHAIN PILLARS · THE VAULT / NFTs · SPANKY ARMY · DEADS CULTURE · MERCH VAULT · SPANKY HUMOR.</p></div><div><b>VOICE & AUDIENCE</b><p>Confident, provocative, playful and crypto-native. Speak to curious builders, collectors, digital communities and people questioning how money and access work.</p></div><div><b>CREATION RULES</b><p>One clear idea per post. Mix punchlines with useful education. Use uppercase signature phrases sparingly, emojis with restraint and hashtags only when relevant.</p></div><div><b>TRUST & CONSISTENCY</b><p>No profit promises, invented utility, fake partnerships or unsupported breaking-news claims. Verify current events before reacting. Preserve approved posts and keep the six daily editorial lanes balanced.</p></div></div></section>
 <section class="stats"><div class="stat"><span>Total tweets</span><strong id="statTotal">0</strong></div><div class="stat"><span>Needs approval</span><strong id="statApproval">0</strong></div><div class="stat"><span>Approved / ready</span><strong id="statReady">0</strong></div><div class="stat"><span>Published manually</span><strong id="statPublished">0</strong></div></section>
-<nav class="tabs"><button class="tab" data-view="calendarView">Weekly calendar</button><button class="tab active" data-view="dailyView">Daily planner · 7 days</button><button class="tab" data-view="libraryView">Tweet library</button><button class="tab" data-view="strategyView">Brand strategy</button><button class="tab" data-view="gmCheosView">SPANKY GM CHEOS</button><button class="tab instagram-tab" data-view="instagramView">INSTAGRAM STUDIO</button><a class="tab" href="./spanky-degen-morning-secrets.html">MORNING SECRETS ↗</a><button class="tab" data-view="reportsView">Reports</button></nav>
+<nav class="tabs"><button class="tab" data-view="calendarView">Weekly calendar</button><button class="tab active" data-view="dailyView">Daily planner · 7 days</button><button class="tab" data-view="libraryView">Tweet library</button><button class="tab" data-view="strategyView">Brand strategy</button><button class="tab" data-view="gmCheosView">SPANKY GM CHEOS</button><button class="tab instagram-tab" data-view="instagramView">INSTAGRAM STUDIO</button><button class="tab instagram-tab" data-view="instagramScheduleView">INSTAGRAM WEEKLY PLAN</button><a class="tab" href="./spanky-degen-morning-secrets.html">MORNING SECRETS ↗</a><button class="tab" data-view="reportsView">Reports</button></nav>
 <section class="view" id="calendarView">
 <div class="panel"><div class="panel-head"><div><h2>Publishing calendar</h2><p>Weekly queue · local browser timezone · manual publishing only</p></div><button class="btn gold" id="calendarAdd">＋ Add post</button></div>
 <div class="weekbar"><div class="weeklabel" id="weekLabel"></div><div class="weekcontrols"><button class="btn small" id="prevWeek">← Prev</button><input class="field" type="date" id="weekDate"><button class="btn small" id="thisWeek">This week</button><button class="btn small" id="nextWeek">Next →</button></div></div>
@@ -71,6 +89,37 @@
 <div class="weekbar"><div class="weeklabel" id="dailyWeekLabel"></div><div class="weekcontrols"><button class="btn small" id="dailyPrev">← Prev</button><input class="field" type="date" id="dailyWeekDate"><button class="btn small" id="dailyToday">This week</button><button class="btn small" id="dailyNext">Next →</button></div></div><div class="slot-legend"><span>09:00 · COMMUNITY</span><span>11:30 · MEME / HUMOR</span><span>13:30 · BRAND UPDATE</span><span>16:00 · EDUCATION</span><span>19:00 · ENGAGEMENT</span><span>21:00 · RECRUITMENT / PROMOTION</span></div><div class="category-legend" id="categoryLegend"></div>
 <div id="dailyPlan" class="daily-plan"></div></div></section>
 
+
+<section class="view" id="instagramScheduleView">
+  <div class="panel ig-panel">
+    <div class="eyebrow" style="color:#83c3ff">SOCIAL OPERATIONS / LOCAL WORKSPACE · WEEKLY EXECUTION</div>
+    <div class="panel-head"><div><h2>THE SPANKY WEEKLY EDITORIAL PLAN</h2><p class="ig-muted">A practical seven-day publishing and production schedule for @thebankofspanky. Check off tasks as the team completes them.</p></div><span class="ig-tag">4 REELS · 3 FEED POSTS · DAILY STORIES</span></div>
+    <div class="weekbar"><div class="weeklabel" id="igWeekLabel" style="color:#d7ebff">THIS WEEK</div><div class="weekcontrols"><button class="btn small ig-btn" id="igPrevWeek">← Prev</button><input class="ig-field" type="date" id="igWeekDate" style="width:150px"><button class="btn small ig-btn" id="igThisWeek">This week</button><button class="btn small ig-btn" id="igNextWeek">Next →</button></div></div>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:12px 0">
+      <div class="ig-card"><b id="igTaskCount" style="font:600 27px var(--serif)">0/0</b><p>Weekly tasks completed</p></div>
+      <div class="ig-card"><b style="font:600 27px var(--serif)">4</b><p>Reels target</p></div>
+      <div class="ig-card"><b style="font:600 27px var(--serif)">3</b><p>Carousel / feed target</p></div>
+    </div>
+    <div class="ig-week-progress"><span id="igWeekProgress"></span></div>
+    <div class="ig-actions" style="margin:12px 0"><button class="btn ig-btn primary" id="igLoadWeek">Load this week's 7 content drafts into Instagram Studio</button><button class="btn ig-btn" id="igResetWeek">Reset task checkboxes for this week</button></div>
+    <p class="ig-muted" id="igWeekStatus" style="font-size:10px">Tasks and weekly progress are saved locally in this browser. Loading drafts will not publish anything.</p>
+  </div>
+  <div class="panel ig-panel">
+    <div class="panel-head"><div><h2>DAILY EXECUTION BOARD</h2><p class="ig-muted">Each day includes the post direction, production tasks and daily community routine.</p></div></div>
+    <div id="igWeekDays" class="ig-week-grid"></div>
+  </div>
+  <div class="panel ig-panel">
+    <div class="panel-head"><div><h2>WEEKLY PRODUCTION ROUTINE</h2><p class="ig-muted">Batch the work so publishing stays consistent without creating content from scratch every day.</p></div></div>
+    <div class="ig-grid">
+      <div class="ig-card"><b>MONDAY · PLAN</b><p>Choose the week's concepts, review references, set the visual direction and write first-draft captions.</p></div>
+      <div class="ig-card"><b>TUESDAY · CREATE</b><p>Generate SPANKY character scenes, fashion editorials, yacht visuals and private-club environments.</p></div>
+      <div class="ig-card"><b>WEDNESDAY · EDIT</b><p>Cut Reels, build carousels, prepare cover images, captions and Story assets.</p></div>
+      <div class="ig-card"><b>THURSDAY · REVIEW</b><p>Check character consistency, spelling, brand colours, claims, CTAs and content quality.</p></div>
+      <div class="ig-card"><b>FRIDAY–SATURDAY · PUBLISH</b><p>Publish approved content manually, reply to comments and engage with relevant accounts.</p></div>
+      <div class="ig-card"><b>SUNDAY · LEARN</b><p>Review reach, watch time, shares, saves, profile visits and link clicks. Carry lessons into next week.</p></div>
+    </div>
+  </div>
+</section>
 
 <section class="view" id="instagramView">
   <div class="panel ig-panel">
@@ -612,6 +661,39 @@ $('igPosts').addEventListener('click',e=>{
  if(b.dataset.igVisual){navigator.clipboard.writeText(p.visual||'').then(()=>$('igSaveStatus').textContent='Visual brief copied.').catch(()=>$('igSaveStatus').textContent='Clipboard unavailable — select and copy the visual brief manually.');return}
  if(b.dataset.igDelete&&confirm('Delete this Instagram draft from this browser?')){igPosts=igPosts.filter(x=>x.id!==p.id);saveIGPosts()}
 });
+
+
+// INSTAGRAM WEEKLY PLAN — independent local task and content-draft storage
+const IG_WEEK_TASKS_KEY='bos_instagram_weekly_tasks_v1';
+const igWeeklyBlueprint=[
+ {day:'MONDAY',pillar:'SPANKY Fashion House',format:'Reel · 9:16',concept:'THE SPANKY DRESS CODE',caption:'The dress code is simple: know who you are before you enter the room.\n\nSPANKY does not chase the room. The room notices.',visual:'Photorealistic luxury fashion campaign. Use the approved SPANKY character reference and preserve his recognizable face. Tailored black designer suit, emerald accent, gold watch, dramatic hotel or private-club entrance, cinematic editorial lighting, vertical 9:16. No fake brand logos.',cta:'Follow @thebankofspanky for the SPANKY lifestyle.',tasks:['Choose the week's seven concepts and visual references.','Create the SPANKY fashion Reel and cover frame.','Write the caption and publish the Reel manually.','Post 3–5 supporting Story frames.','Reply to comments and engage with 15 relevant accounts.']},
+ {day:'TUESDAY',pillar:'The Yacht Club',format:'Carousel · 4:5',concept:'AN ADDRESS MOST PEOPLE WILL NEVER KNOW',caption:'Some views are better without a crowd.\n\nYacht-club state of mind. SPANKY standard.',visual:'Create a cohesive 5-slide luxury travel editorial: superyacht deck at golden hour, elegant exterior details, ocean horizon, refined lounge textures and a cinematic close-up. Emerald, navy, champagne and gold palette. Premium realistic photography, consistent colour grading.',cta:'Save this moodboard. Where should SPANKY sail next?',tasks:['Create 5–7 matching yacht and coastal editorial images.','Arrange the carousel with a strong first-slide hook.','Finalize caption, accessibility text and cover.','Publish carousel and share it to Stories.','Run a Story poll: yacht escape or mountain retreat?']},
+ {day:'WEDNESDAY',pillar:'Private Members Society',format:'Reel · 9:16',concept:'SOME INVITATIONS ARE DIFFERENT',caption:'Not every room needs a sign. Some doors speak for themselves.\n\nWelcome to the SPANKY state of mind.',visual:'Cinematic vertical Reel: grand dark-wood and emerald private-club-inspired entrance, warm brass details, elegant corridor, silhouettes of adult guests in formal eveningwear, slow camera movement and mysterious atmosphere. Treat as fictional brand-world imagery, not a real venue or event.',cta:'What makes a place feel exclusive? Tell us below.',tasks:['Build a 10–15 second cinematic private-society Reel.','Add motion, sound design and a clean cover frame.','Review imagery so fictional scenes are not presented as real events.','Publish Reel and add a question sticker to Stories.','Respond to comments and save audience ideas.']},
+ {day:'THURSDAY',pillar:'The Lifestyle',format:'Carousel · 4:5',concept:'THE 1% LIFESTYLE MOODBOARD',caption:'Architecture. Design. Detail. Perspective.\n\nLuxury is a point of view.',visual:'Premium editorial carousel featuring contemporary architecture, an exotic car detail, private dining table styling, a beautiful hotel interior and a travel scene. Consistent deep navy, emerald, black and champagne palette; refined magazine photography, no visible misleading logos.',cta:'Which slide sets the mood? 1, 2, 3, 4 or 5?',tasks:['Select five lifestyle images that feel like one editorial story.','Design a consistent carousel layout and cover.','Prepare caption and slide order.','Publish carousel and ask followers to choose a favourite slide.','Check saves and shares after publishing.']},
+ {day:'FRIDAY',pillar:'The Bank & Vault',format:'Reel · 9:16',concept:'NOT EVERYONE GETS THE KEY',caption:'A key means nothing without a door worth opening. 🔐\n\nExplore the BANK OF SPANKY NOT YOUR MONEY collection and the SPANKY VAULT. Check the official collection details before you mint.',visual:'Photorealistic cinematic brand film: monumental dark emerald and black bank vault, brushed gold mechanisms, premium collectible card displayed as a key, dramatic golden light and BANK OF SPANKY identity. Keep text minimal and legible. Do not depict fictional benefits or financial returns.',cta:'Explore the official NOT YOUR MONEY collection: https://gravemint.io/mint/2nw995',tasks:['Create the Bank/Vault Reel using approved collection artwork.','Verify all current NFT price, supply and holder-benefit details before publishing.','Make a clear distinction between active access and future concepts.','Publish Reel with the official collection destination.','Answer genuine questions without promising returns.']},
+ {day:'SATURDAY',pillar:'SPANKY Attitude',format:'Reel · 9:16',concept:'SPANKY OWNS THE DRESS CODE',caption:'They said dress for the job you want. SPANKY dressed for the building. 😎\n\nSome people bring a briefcase. Some bring main-character energy.',visual:'Funny photorealistic vertical character Reel starring the same adult SPANKY identity. He enters an absurdly luxurious lobby with effortless confidence, adjusts his sunglasses and gives a knowing look to camera. Premium fashion, playful timing, clean visual comedy, no other character replacing SPANKY.',cta:'Tag the friend who arrives like they own the place.',tasks:['Create a short funny SPANKY character Reel.','Add a strong first-second hook and punchline.','Prepare a bold cover and caption.','Publish and invite shares or friend tags.','Engage with the audience and collect future joke ideas.']},
+ {day:'SUNDAY',pillar:'Private Members Society',format:'Single image · 4:5',concept:'SUNDAY AT THE SOCIETY',caption:'A slower pace. A sharper point of view.\n\nThat is the Sunday standard.',visual:'Single premium editorial still: quiet private-dining-inspired terrace, sculptural architecture, soft morning light, emerald foliage, champagne and dark navy accents. No identifiable real venue, event or membership claims. Elegant magazine composition.',cta:'What should next week's SPANKY editorial explore?',tasks:['Publish the Sunday editorial image and daily Story recap.','Share one behind-the-scenes frame from the week's production.','Review Reel watch time, reach, shares, saves and profile visits.','Record the top-performing post and one lesson.','Choose next week's seven concepts and reset the board for planning.']}
+];
+function igWeekStart(date){const d=new Date(date+'T12:00:00');const day=(d.getDay()+6)%7;d.setDate(d.getDate()-day);d.setHours(12,0,0,0);return d}
+function igWeekKey(){return isoDate(igWeekStart($('igWeekDate').value||isoDate(new Date())))}
+function igTaskState(){try{return JSON.parse(localStorage.getItem(IG_WEEK_TASKS_KEY)||'{}')}catch(e){return {}}}
+function saveIgTaskState(state){localStorage.setItem(IG_WEEK_TASKS_KEY,JSON.stringify(state))}
+function renderIgWeek(){
+ const start=igWeekStart($('igWeekDate').value||isoDate(new Date()));const key=isoDate(start);const end=new Date(start);end.setDate(end.getDate()+6);
+ $('igWeekLabel').textContent=key+' — '+isoDate(end);
+ const state=igTaskState(),week=state[key]||{},root=$('igWeekDays');let total=0,complete=0;
+ root.innerHTML=igWeeklyBlueprint.map((item,index)=>{const d=new Date(start);d.setDate(d.getDate()+index);const date=isoDate(d);const checks=week[index]||[];total+=item.tasks.length;complete+=checks.length;return '<article class="ig-week-day '+(checks.length===item.tasks.length?'done':'')+'"><div class="ig-week-day-head"><div><span class="ig-tag">'+item.day+'</span><h3>'+item.concept+'</h3><p>'+date+' · '+item.pillar+' · '+item.format+'</p></div><span class="ig-tag">'+checks.length+'/'+item.tasks.length+'</span></div><p>'+item.caption.replace(/\n/g,'<br>')+'</p><div class="ig-week-task"><span style="color:#83c3ff;font-weight:700">VISUAL</span><span>'+item.visual+'</span></div>'+item.tasks.map((task,ti)=>'<label class="ig-week-task"><input type="checkbox" data-ig-week-day="'+index+'" data-ig-week-task="'+ti+'" '+(checks.includes(ti)?'checked':'')+'><span>'+task+'</span></label>').join('')+'</article>'}).join('');
+ $('igTaskCount').textContent=complete+'/'+total;$('igWeekProgress').style.width=(total?complete/total*100:0)+'%';
+ $('igWeekStatus').textContent='Week of '+key+' · '+complete+' of '+total+' tasks complete. Progress is saved in this browser.';
+}
+$('igWeekDays').addEventListener('change',e=>{const c=e.target;if(!c.matches('input[type=checkbox][data-ig-week-day]'))return;const key=igWeekKey(),state=igTaskState();state[key]=state[key]||{};const di=c.dataset.igWeekDay,ti=Number(c.dataset.igWeekTask),arr=state[key][di]||[];state[key][di]=c.checked?[...new Set([...arr,ti])]:arr.filter(x=>x!==ti);saveIgTaskState(state);renderIgWeek()});
+$('igPrevWeek').onclick=()=>{const d=igWeekStart(igWeekKey());d.setDate(d.getDate()-7);$('igWeekDate').value=isoDate(d);renderIgWeek()};
+$('igNextWeek').onclick=()=>{const d=igWeekStart(igWeekKey());d.setDate(d.getDate()+7);$('igWeekDate').value=isoDate(d);renderIgWeek()};
+$('igThisWeek').onclick=()=>{$('igWeekDate').value=isoDate(new Date());renderIgWeek()};
+$('igWeekDate').onchange=renderIgWeek;
+$('igResetWeek').onclick=()=>{const key=igWeekKey();if(!confirm('Reset all Instagram task checkboxes for the week of '+key+'?'))return;const state=igTaskState();delete state[key];saveIgTaskState(state);renderIgWeek()};
+$('igLoadWeek').onclick=()=>{const start=igWeekStart(igWeekKey());let added=0,updated=0;igWeeklyBlueprint.forEach((item,index)=>{const d=new Date(start);d.setDate(d.getDate()+index);const date=isoDate(d),idv='ig_week_'+date;const record={id:idv,date,pillar:item.pillar,format:item.format,status:'Draft',concept:item.concept,caption:item.caption,visual:item.visual,cta:item.cta,updatedAt:new Date().toISOString(),weeklyPlan:true};const at=igPosts.findIndex(p=>p.id===idv);if(at>=0){if(!confirm('A weekly draft already exists for '+date+'. Update the seven matching weekly-plan drafts?'))return;igPosts[at]=record;updated++}else{igPosts.unshift(record);added++}});saveIGPosts();$('igWeekStatus').textContent=added+' new drafts added; '+updated+' existing weekly drafts updated. Nothing has been published.';};
+$('igWeekDate').value=isoDate(new Date());renderIgWeek();
 
 load();importDec9To20Plan();enrichDec9To20VisualPrompts();$('timezoneSelect').value=cadence.timeZone||'Europe/Lisbon';fillCats();render();$('categoryLegend').innerHTML=CATS.map(c=>'<span style="color:'+catColor(c)+';border-color:'+catColor(c)+'">'+esc(c)+'</span>').join('');
 })();
