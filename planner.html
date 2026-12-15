@@ -22,6 +22,33 @@
 #gmCheosView .toolbar{display:flex;gap:8px;flex-wrap:wrap}
 #gmCheosView .toolbar .btn{min-height:38px}
 @media(max-width:700px){#gmCheosView .formgrid{grid-template-columns:1fr}#gmCheosView .formgroup.full{grid-column:auto}#gmCheosView textarea{min-height:340px}}
+
+/* INSTAGRAM STUDIO — separate blue editorial workspace */
+.instagram-tab{color:#9fc9f2!important;border-color:rgba(83,153,224,.45)!important}
+.instagram-tab.active{color:#d7ebff!important;border-color:#69b4ff!important}
+#instagramView .ig-panel{background:linear-gradient(145deg,#071a31 0%,#0a2442 52%,#08172b 100%);border:1px solid rgba(92,166,235,.42);box-shadow:0 14px 38px rgba(0,0,0,.22)}
+#instagramView .ig-panel h2,#instagramView .ig-panel h3{color:#e5f2ff}
+#instagramView .ig-eyebrow{color:#83c3ff}
+#instagramView .ig-muted{color:#a9c5df}
+#instagramView .ig-card{background:rgba(4,17,33,.78);border:1px solid rgba(103,173,235,.25);padding:14px;min-width:0}
+#instagramView .ig-card b{color:#c5e3ff}
+#instagramView .ig-card p,#instagramView .ig-card li{color:#a9c5df;line-height:1.7;font-size:11px}
+#instagramView .ig-field{width:100%;background:#061326;color:#edf6ff;border:1px solid rgba(112,180,239,.38);padding:11px;border-radius:3px;outline:none}
+#instagramView .ig-field:focus{border-color:#80c4ff;box-shadow:0 0 0 2px rgba(89,166,232,.12)}
+#instagramView label{color:#a9d3fa;font-size:9px;letter-spacing:.13em;text-transform:uppercase}
+#instagramView .ig-btn{background:#12365a;border:1px solid #4b91ce;color:#e7f4ff}
+#instagramView .ig-btn.primary{background:linear-gradient(135deg,#9bd2ff,#397ebc);color:#06172a;border-color:#b4e0ff}
+#instagramView .ig-post{background:#07182c;border:1px solid rgba(103,173,235,.3);padding:14px;margin-bottom:10px}
+#instagramView .ig-post p{white-space:pre-wrap;line-height:1.65;color:#e4effa;overflow-wrap:anywhere}
+#instagramView .ig-tag{display:inline-block;border:1px solid rgba(129,194,248,.35);padding:4px 7px;color:#a9d7ff;font-size:8px;letter-spacing:.1em;text-transform:uppercase;margin:0 5px 5px 0}
+#instagramView .ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#instagramView .ig-formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#instagramView .ig-formgroup{display:flex;flex-direction:column;gap:6px;min-width:0}
+#instagramView .ig-formgroup.full{grid-column:1/-1}
+#instagramView .ig-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+#instagramView .ig-post-meta{display:flex;gap:8px;flex-wrap:wrap;color:#8fb4d8;font-size:9px;margin:8px 0}
+@media(max-width:850px){#instagramView .ig-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){#instagramView .ig-grid,#instagramView .ig-formgrid{grid-template-columns:1fr}#instagramView .ig-formgroup.full{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -31,7 +58,7 @@
 <div class="notice"><b>Planner save location:</b> drafts remain saved in this browser. Connect community publishing to mirror approved and published tweets to SPANKY X COMMANDER. Changes to the member-visible feed trigger a live update notification. Export backups regularly.</div>
 <section class="panel strategy-banner" style="margin-bottom:16px"><div class="panel-head"><div><div class="eyebrow">PERMANENT EDITORIAL GUIDE / BANK OF SPANKY</div><h2 style="font:600 27px var(--serif);margin:5px 0">BANK SWAGGER × MONETARY IDEAS × CRYPTO CULTURE × COMMUNITY.</h2><p>Our X feed should entertain, challenge assumptions, explain the vision and turn attention into informed participation.</p></div><a class="btn small" id="strategyJumpTop" href="https://github.com/shopelevateworld-hash/bank-of-spanky/blob/main/docs/BANK-OF-SPANKY-MARKETING-STRATEGY-DEGEN-MODE.md" target="_blank" rel="noopener noreferrer">Read full marketing strategy ↗</a></div><div class="strategy-guide"><div><b>OVERALL STRATEGY</b><p>Build a recognizable, rebellious financial-culture brand. Lead with memorable voice, explain the system we question, show what BANK OF SPANKY is building, then invite people to explore the community, vault and merch.</p></div><div><b>CORE THEMES</b><p>THE BANK · THE SYSTEM · BLOCKCHAIN PILLARS · THE VAULT / NFTs · SPANKY ARMY · DEADS CULTURE · MERCH VAULT · SPANKY HUMOR.</p></div><div><b>VOICE & AUDIENCE</b><p>Confident, provocative, playful and crypto-native. Speak to curious builders, collectors, digital communities and people questioning how money and access work.</p></div><div><b>CREATION RULES</b><p>One clear idea per post. Mix punchlines with useful education. Use uppercase signature phrases sparingly, emojis with restraint and hashtags only when relevant.</p></div><div><b>TRUST & CONSISTENCY</b><p>No profit promises, invented utility, fake partnerships or unsupported breaking-news claims. Verify current events before reacting. Preserve approved posts and keep the six daily editorial lanes balanced.</p></div></div></section>
 <section class="stats"><div class="stat"><span>Total tweets</span><strong id="statTotal">0</strong></div><div class="stat"><span>Needs approval</span><strong id="statApproval">0</strong></div><div class="stat"><span>Approved / ready</span><strong id="statReady">0</strong></div><div class="stat"><span>Published manually</span><strong id="statPublished">0</strong></div></section>
-<nav class="tabs"><button class="tab" data-view="calendarView">Weekly calendar</button><button class="tab active" data-view="dailyView">Daily planner · 7 days</button><button class="tab" data-view="libraryView">Tweet library</button><button class="tab" data-view="strategyView">Brand strategy</button><button class="tab" data-view="gmCheosView">SPANKY GM CHEOS</button><a class="tab" href="./spanky-degen-morning-secrets.html">MORNING SECRETS ↗</a><button class="tab" data-view="reportsView">Reports</button></nav>
+<nav class="tabs"><button class="tab" data-view="calendarView">Weekly calendar</button><button class="tab active" data-view="dailyView">Daily planner · 7 days</button><button class="tab" data-view="libraryView">Tweet library</button><button class="tab" data-view="strategyView">Brand strategy</button><button class="tab" data-view="gmCheosView">SPANKY GM CHEOS</button><button class="tab instagram-tab" data-view="instagramView">INSTAGRAM STUDIO</button><a class="tab" href="./spanky-degen-morning-secrets.html">MORNING SECRETS ↗</a><button class="tab" data-view="reportsView">Reports</button></nav>
 <section class="view" id="calendarView">
 <div class="panel"><div class="panel-head"><div><h2>Publishing calendar</h2><p>Weekly queue · local browser timezone · manual publishing only</p></div><button class="btn gold" id="calendarAdd">＋ Add post</button></div>
 <div class="weekbar"><div class="weeklabel" id="weekLabel"></div><div class="weekcontrols"><button class="btn small" id="prevWeek">← Prev</button><input class="field" type="date" id="weekDate"><button class="btn small" id="thisWeek">This week</button><button class="btn small" id="nextWeek">Next →</button></div></div>
@@ -44,6 +71,47 @@
 <div class="weekbar"><div class="weeklabel" id="dailyWeekLabel"></div><div class="weekcontrols"><button class="btn small" id="dailyPrev">← Prev</button><input class="field" type="date" id="dailyWeekDate"><button class="btn small" id="dailyToday">This week</button><button class="btn small" id="dailyNext">Next →</button></div></div><div class="slot-legend"><span>09:00 · COMMUNITY</span><span>11:30 · MEME / HUMOR</span><span>13:30 · BRAND UPDATE</span><span>16:00 · EDUCATION</span><span>19:00 · ENGAGEMENT</span><span>21:00 · RECRUITMENT / PROMOTION</span></div><div class="category-legend" id="categoryLegend"></div>
 <div id="dailyPlan" class="daily-plan"></div></div></section>
 
+
+<section class="view" id="instagramView">
+  <div class="panel ig-panel">
+    <div class="eyebrow ig-eyebrow">SOCIAL OPERATIONS / LOCAL WORKSPACE · INSTAGRAM</div>
+    <div class="panel-head"><div><h2>THE 1% LIFESTYLE DESK</h2><p class="ig-muted">A separate editorial workspace for @thebankofspanky. Fashion-house energy, private-club culture and the SPANKY universe.</p></div><a class="btn small ig-btn" href="./instagram-strategy.html" target="_blank" rel="noopener">Open full Instagram strategy ↗</a></div>
+    <div class="ig-grid">
+      <div class="ig-card"><b>01 / FASHION HOUSE</b><p>Luxury fashion editorials, tailored looks, accessories, character styling and campaign photography.</p><span class="ig-tag">25% target mix</span></div>
+      <div class="ig-card"><b>02 / YACHT CLUB</b><p>Superyachts, coastal escapes, summer gatherings, travel and cinematic golden-hour scenes.</p><span class="ig-tag">20% target mix</span></div>
+      <div class="ig-card"><b>03 / PRIVATE SOCIETY</b><p>Members-club atmosphere, private dining, invitations, interiors and community culture.</p><span class="ig-tag">20% target mix</span></div>
+      <div class="ig-card"><b>04 / THE LIFESTYLE</b><p>Cars, architecture, estates, hospitality, fine dining and aspirational everyday moments.</p><span class="ig-tag">15% target mix</span></div>
+      <div class="ig-card"><b>05 / THE BANK & VAULT</b><p>Bank identity, NOT YOUR MONEY collectibles, confirmed holder access and ecosystem storytelling.</p><span class="ig-tag">10% target mix</span></div>
+      <div class="ig-card"><b>06 / SPANKY ATTITUDE</b><p>Character-led humour, sharp captions, luxury satire, memes and behind-the-scenes personality.</p><span class="ig-tag">10% target mix</span></div>
+    </div>
+  </div>
+  <div class="panel ig-panel">
+    <div class="panel-head"><div><h2>INSTAGRAM CONTENT BUILDER</h2><p class="ig-muted">Create and save Instagram drafts in this browser, separately from the X queue.</p></div><span class="ig-tag">MANUAL REVIEW · NO AUTO-PUBLISHING</span></div>
+    <form id="igForm">
+      <input type="hidden" id="igPostId">
+      <div class="ig-formgrid">
+        <div class="ig-formgroup"><label for="igDate">Planned date</label><input class="ig-field" type="date" id="igDate"></div>
+        <div class="ig-formgroup"><label for="igPillar">Content pillar</label><select class="ig-field" id="igPillar"><option>SPANKY Fashion House</option><option>The Yacht Club</option><option>Private Members Society</option><option>The Lifestyle</option><option>The Bank & Vault</option><option>SPANKY Attitude</option></select></div>
+        <div class="ig-formgroup"><label for="igFormat">Format</label><select class="ig-field" id="igFormat"><option>Reel · 9:16</option><option>Carousel · 4:5</option><option>Single image · 4:5</option><option>Story · 9:16</option><option>Photo dump · 4:5</option></select></div>
+        <div class="ig-formgroup"><label for="igStatus">Workflow status</label><select class="ig-field" id="igStatus"><option>Idea</option><option>Draft</option><option>Needs review</option><option>Approved</option><option>Published manually</option></select></div>
+        <div class="ig-formgroup full"><label for="igConcept">Post concept / working title</label><input class="ig-field" id="igConcept" maxlength="140" placeholder="e.g. The invitation was never meant for everyone"></div>
+        <div class="ig-formgroup full"><label for="igCaption">Caption</label><textarea class="ig-field" id="igCaption" rows="5" placeholder="Write the Instagram caption. Lead with a strong first line."></textarea></div>
+        <div class="ig-formgroup full"><label for="igVisual">Visual direction / generation prompt</label><textarea class="ig-field" id="igVisual" rows="5" placeholder="Describe the scene, character reference, wardrobe, location, lighting, framing and visual details."></textarea></div>
+        <div class="ig-formgroup full"><label for="igCTA">Call to action / destination</label><input class="ig-field" id="igCTA" placeholder="e.g. Discover the SPANKY VAULT · link in bio"></div>
+      </div>
+      <div class="ig-actions"><button class="btn ig-btn primary" type="submit">Save Instagram draft</button><button class="btn ig-btn" type="button" id="igReset">New draft</button><button class="btn ig-btn" type="button" id="igExport">Export Instagram drafts</button></div>
+      <p class="ig-muted" id="igSaveStatus" style="font-size:10px;margin-top:10px">Drafts are stored locally in this browser. Export a backup before clearing browser data.</p>
+    </form>
+  </div>
+  <div class="panel ig-panel">
+    <div class="panel-head"><div><h2>INSTAGRAM CONTENT QUEUE</h2><p class="ig-muted">Your saved concepts, captions and creative briefs.</p></div><div class="toolbar" style="margin:0"><select class="ig-field" id="igFilter" style="width:auto;min-width:150px"><option value="">All statuses</option><option>Idea</option><option>Draft</option><option>Needs review</option><option>Approved</option><option>Published manually</option></select></div></div>
+    <div id="igPosts"><div class="empty-state">No Instagram drafts yet. Start with a fashion, yacht-club or private-society concept.</div></div>
+  </div>
+  <div class="panel ig-panel">
+    <div class="panel-head"><div><h2>EDITORIAL RULES</h2><p class="ig-muted">Keep the feed coherent, aspirational and unmistakably SPANKY.</p></div></div>
+    <div class="guidelines"><div><h3 style="color:#a9d7ff">The visual code</h3><ul><li>Emerald green, deep navy, black, rich gold, champagne and ivory.</li><li>Fashion-editorial photography, cinematic lighting and intentional compositions.</li><li>Use the approved SPANKY reference to preserve character identity.</li><li>Mix full-bleed lifestyle imagery with restrained magazine-style typography.</li><li>Avoid generic crypto coin graphics and random unrelated luxury stock aesthetics.</li></ul></div><div><h3 style="color:#a9d7ff">The trust code</h3><ul><li>Make the lifestyle aspirational, but do not pretend fictional scenes are real events.</li><li>Do not claim a real private club, yacht gathering or membership benefit exists unless confirmed.</li><li>Clearly distinguish current NFT-holder access from future or proposed experiences.</li><li>No fabricated testimonials, partnerships, guest lists, member counts or performance claims.</li><li>Use real account analytics to refine formats, posting times and content mix.</li></ul></div></div>
+  </div>
+</section>
 <section class="view" id="gmCheosView">
 <div class="panel">
   <div class="eyebrow">DAILY MORNING RITUAL / SPANKY AFTER HOURS</div>
