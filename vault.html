@@ -112,6 +112,43 @@ h1{font:500 clamp(42px,7vw,82px)/.94 "Cormorant Garamond",Georgia,serif;letter-s
 .social-link.soon:hover{transform:none;filter:none}
 .social-link .soon-label{display:block;font-size:6px;letter-spacing:.1em;color:#473719;margin-left:-5px;margin-top:12px}
 @media(max-width:560px){.social-hub{width:calc(100% - 20px);margin-top:17px;padding:6px 5px}.social-links{justify-content:space-around;gap:2px}.social-link{flex-direction:column;gap:3px;padding:4px 2px}.social-link svg{width:24px;height:24px;flex-basis:24px}.social-link .social-wordmark{font-size:5px;letter-spacing:.08em}.social-link .soon-label{font-size:5px;margin:0}}
+
+/* SPANKY PUMP.FUN COIN BOARD */
+.coin-board{width:min(1100px,94vw);margin:42px auto 38px;scroll-margin-top:24px}
+.coin-board-head{text-align:center;margin-bottom:24px}
+.coin-board-head .eyebrow{font-size:8px;letter-spacing:.35em}
+.coin-board-head h2{font:500 clamp(34px,5vw,52px)/1 "Cormorant Garamond",Georgia,serif;margin:10px 0;color:#f4e8c6}
+.coin-board-head p{font-size:10px;line-height:1.8;letter-spacing:.08em;color:#9eada1;max-width:620px;margin:0 auto}
+.coin-feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding:clamp(20px,4vw,38px);border:1px solid #e0bf6e;border-radius:15px;background:radial-gradient(ellipse at 20% 15%,#3a2b124d,transparent 55%),linear-gradient(135deg,#18251a,#07100b 70%);box-shadow:0 16px 48px #0009,0 0 32px #d6b66b18,inset 0 1px #fff1;position:relative;overflow:hidden}
+.coin-feature:before{content:"";position:absolute;inset:8px;border:1px solid #d6b66b35;border-radius:10px;pointer-events:none}
+.coin-feature-art{min-height:245px;display:grid;place-items:center;border:1px solid #d6b66b38;border-radius:12px;background:radial-gradient(circle,#d6b66b22,transparent 65%),linear-gradient(145deg,#102719,#050b08);position:relative;overflow:hidden}
+.coin-feature-art .coin-emblem{width:142px;height:142px;border:2px solid #d6b66b;border-radius:50%;display:grid;place-items:center;color:#f3dda0;font:600 76px "Cormorant Garamond",Georgia,serif;text-shadow:0 0 25px #d6b66b88;box-shadow:0 0 0 9px #d6b66b12,0 0 45px #d6b66b33,inset 0 0 25px #d6b66b22}
+.coin-feature-copy{position:relative;z-index:1;min-width:0}
+.coin-live-label{display:inline-flex;align-items:center;gap:8px;color:#f3dda0;font-size:8px;font-weight:800;letter-spacing:.2em;border:1px solid #d6b66b88;padding:7px 10px;border-radius:3px}
+.coin-live-label:before{content:"";width:6px;height:6px;background:#d6b66b;border-radius:50%;box-shadow:0 0 10px #d6b66b}
+.coin-feature-copy h3{font:600 clamp(32px,4vw,48px)/.95 "Cormorant Garamond",Georgia,serif;margin:17px 0 8px;color:#fff0c9}
+.coin-feature-copy>p{font-size:10px;line-height:1.8;color:#aebbb0;margin:0 0 18px}
+.coin-ca{padding:12px;border:1px solid #d6b66b55;background:#03090699;border-radius:6px}
+.coin-ca label{display:block;color:#d6b66b;font-size:8px;font-weight:800;letter-spacing:.2em;margin-bottom:8px}
+.coin-ca-value{font:10px/1.6 monospace;color:#d6d4c8;overflow-wrap:anywhere}
+.coin-pending{color:#849187;font-style:italic}
+.coin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.coin-action{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 17px;border-radius:4px;font-size:8px;font-weight:800;letter-spacing:.14em;text-decoration:none}
+.coin-action.primary{background:linear-gradient(110deg,#9c742d,#f3dda0,#b58a3d);color:#151006}
+.coin-action.disabled{border:1px solid #657367;color:#78877b;cursor:not-allowed}
+.coin-list-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:32px 2px 14px}
+.coin-list-head h3{font:500 30px "Cormorant Garamond",Georgia,serif;margin:0;color:#f2e4bd}
+.coin-list-head span{font-size:8px;letter-spacing:.17em;color:#a99460}
+.coin-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.coin-slot{padding:17px;border:1px solid #d6b66b42;border-radius:9px;background:linear-gradient(145deg,#102319,#07100b);min-width:0}
+.coin-slot-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:16px}
+.coin-slot-icon{width:38px;height:38px;border:1px solid #d6b66b77;border-radius:50%;display:grid;place-items:center;color:#d6b66b;font:22px Georgia,serif}
+.coin-slot-status{font-size:7px;letter-spacing:.12em;color:#a99460}
+.coin-slot h4{font:600 23px "Cormorant Garamond",Georgia,serif;margin:0 0 4px;color:#f2e4bd}
+.coin-slot p{font-size:9px;color:#829287;line-height:1.6;margin:0}
+.coin-note{margin:18px auto 0;text-align:center;max-width:780px;color:#7f8e82;font-size:8px;line-height:1.8;letter-spacing:.04em}
+@media(max-width:760px){.coin-feature{grid-template-columns:1fr}.coin-feature-art{min-height:185px}.coin-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.coin-list{grid-template-columns:1fr}.coin-list-head{align-items:start;flex-direction:column;gap:5px}.coin-feature{padding:18px}}
 @media(max-width:900px){.map-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}.vault-core{grid-column:1/-1;grid-row:1;min-height:420px}.pos-a,.pos-b,.pos-c,.pos-d,.pos-e,.pos-f{grid-column:auto;grid-row:auto}.extra-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.topbar{padding:18px 20px}.brand{font-size:8px}.brand img{width:34px;height:34px}.intro{padding-top:20px}.map-wrap{width:92vw;margin-top:28px}.map-grid{grid-template-columns:1fr;gap:12px}.vault-core{grid-column:1;min-height:370px;grid-row:auto}.node{min-height:112px;padding:12px}.node-media{width:104px;height:104px;flex-basis:104px}.extra-grid{grid-template-columns:1fr 1fr;gap:10px}.extra-grid .node h2{font-size:20px}.extra-grid .node p{font-size:8px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -164,8 +201,8 @@ h1{font:500 clamp(42px,7vw,82px)/.94 "Cormorant Garamond",Georgia,serif;letter-s
 <a class="node live pos-c" href="./rug-zilly.html">
 <div class="node-media"><img src="./assets/images/VAULT/rug-zilly-magazine.png" alt="Rug Zilly Magazine"></div><div class="node-copy"><div class="node-kicker">03 / CULTURE</div><h2>RUG ZILLY MAGAZINE</h2><p>Crypto culture, memes, stories and market satire.</p><span class="status">OPEN MAGAZINE ↗</span></div>
 </a>
-<a class="node soon pos-d" href="#upcoming-coin">
-<div class="node-media"><img src="./assets/images/VAULT/upcoming-coin.png" alt="Upcoming Bank of Spanky coin"></div><div class="node-copy"><div class="node-kicker">04 / TOKEN</div><h2>UPCOMING COIN</h2><p>A new chapter in the Spanky ecosystem.</p><span class="status">IN DEVELOPMENT</span></div>
+<a class="node live pos-d" href="#upcoming-coin">
+<div class="node-media"><img src="./assets/images/VAULT/upcoming-coin.png" alt="Upcoming Bank of Spanky coin"></div><div class="node-copy"><div class="node-kicker">04 / TOKEN</div><h2>UPCOMING COIN</h2><p>A new chapter in the Spanky ecosystem.</p><span class="status">OPEN COIN BOARD ↗</span></div>
 </a>
 <a class="node live pos-e" href="./nfts.html">
 <div class="node-media"><img src="./assets/images/VAULT/not-your-money-nfts.png" alt="Not Your Money NFT collection"></div><div class="node-copy"><div class="node-kicker">05 / COLLECT</div><h2>NOT YOUR MONEY NFTs</h2><p>The original collection. Your ticket to the Vault.</p><span class="status">VIEW COLLECTION ↗</span></div>
@@ -182,6 +219,37 @@ h1{font:500 clamp(42px,7vw,82px)/.94 "Cormorant Garamond",Georgia,serif;letter-s
 <div class="core-seal">SEE WHAT YOUR NFT CAN GET YOU TODAY</div>
 </div>
 </section>
+
+<section id="upcoming-coin" class="coin-board" aria-labelledby="coin-board-title">
+  <div class="coin-board-head">
+    <div class="eyebrow">04 / TOKEN · PUMP.FUN LAUNCHPAD</div>
+    <h2 id="coin-board-title">THE SPANKY COIN BOARD</h2>
+    <p>One place to discover Spanky launches. The featured coin gets the spotlight; every listing will include its verified mint address and a direct trading link.</p>
+  </div>
+  <article class="coin-feature">
+    <div class="coin-feature-art" aria-label="Featured Spanky coin artwork placeholder"><div class="coin-emblem">S</div></div>
+    <div class="coin-feature-copy">
+      <span class="coin-live-label">FEATURED SPANKY COIN · DETAILS PENDING</span>
+      <h3>THE CURRENT SPANKY LAUNCH</h3>
+      <p>This space highlights the current coin with its ticker, launch information and verified contract address. Listing details will be added once confirmed.</p>
+      <div class="coin-ca">
+        <label>CONTRACT / MINT ADDRESS (CA)</label>
+        <div class="coin-ca-value coin-pending">Verified address will appear here</div>
+      </div>
+      <div class="coin-actions">
+        <span class="coin-action disabled" aria-disabled="true">TRADING LINK COMING SOON</span>
+      </div>
+    </div>
+  </article>
+  <div class="coin-list-head"><h3>MORE FROM THE SPANKY LAUNCHPAD</h3><span>ADDITIONAL COIN LISTINGS</span></div>
+  <div class="coin-list">
+    <article class="coin-slot"><div class="coin-slot-top"><span class="coin-slot-icon">✦</span><span class="coin-slot-status">LISTING SLOT 02</span></div><h4>SPANKY COIN</h4><p>Token name, ticker, mint address and Pump.fun link to be added.</p></article>
+    <article class="coin-slot"><div class="coin-slot-top"><span class="coin-slot-icon">♛</span><span class="coin-slot-status">LISTING SLOT 03</span></div><h4>SPANKY COIN</h4><p>Token name, ticker, mint address and Pump.fun link to be added.</p></article>
+    <article class="coin-slot"><div class="coin-slot-top"><span class="coin-slot-icon">◈</span><span class="coin-slot-status">LISTING SLOT 04</span></div><h4>SPANKY COIN</h4><p>Token name, ticker, mint address and Pump.fun link to be added.</p></article>
+  </div>
+  <p class="coin-note">Always verify the full Solana mint address before trading. Coin names and tickers can be copied by unrelated tokens. This board is an information directory, not a recommendation to buy or sell.</p>
+</section>
+
 <div class="unlock-banner" id="next-chapter-banner" aria-expanded="false">
 <button class="unlock-trigger" id="unlock-next-chapter" type="button" aria-controls="future" aria-expanded="false">
 <span class="unlock-kicker">BEYOND THE VAULT · CHAPTER TWO</span>
