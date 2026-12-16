@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#06130e">
+<meta name="description" content="Explore the Spanky coin launches on Pump.fun. Verify each token mint before trading.">
+<title>SPANKY COIN BOARD — BANK OF SPANKY</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050b08;--gold:#d6b66b;--gold2:#f3dda0;--muted:#9eaa9f;--line:rgba(214,182,107,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 10%,#173b29 0,#0a1b12 36%,#050907 76%);color:#f4efdf;font-family:"DM Sans",Arial,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}.topbar{width:min(1440px,100%);margin:auto;padding:24px 5vw;display:flex;justify-content:space-between;align-items:center;gap:18px}.brand{display:flex;align-items:center;gap:12px;font-size:10px;letter-spacing:.24em;color:var(--gold2);font-weight:800}.brand img{width:40px;height:40px;object-fit:contain}.back{font-size:9px;letter-spacing:.17em;color:#c6cdbf;border-bottom:1px solid var(--line);padding-bottom:6px}
+.hero{text-align:center;padding:42px 20px 24px}.eyebrow{font-size:9px;letter-spacing:.38em;color:var(--gold);font-weight:800}.hero h1{font:500 clamp(48px,8vw,88px)/.88 "Cormorant Garamond",Georgia,serif;letter-spacing:.035em;margin:17px 0 15px}.hero p{max-width:650px;margin:0 auto;color:#aebbb0;font-size:10px;line-height:1.9;letter-spacing:.1em}
+.board{width:min(1120px,92vw);margin:30px auto 70px}.featured{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,42px);padding:clamp(20px,4vw,42px);border:1px solid #e0bf6e;border-radius:17px;background:radial-gradient(ellipse at 20% 15%,#3a2b124d,transparent 55%),linear-gradient(135deg,#18251a,#07100b 70%);box-shadow:0 16px 48px #0009,0 0 32px #d6b66b18,inset 0 1px #fff1;position:relative;overflow:hidden}.featured:before{content:"";position:absolute;inset:8px;border:1px solid #d6b66b35;border-radius:11px;pointer-events:none}
+.feature-art{min-height:300px;display:grid;place-items:center;border:1px solid #d6b66b38;border-radius:12px;background:radial-gradient(circle,#d6b66b22,transparent 65%),linear-gradient(145deg,#102719,#050b08);position:relative;overflow:hidden}.coin-emblem{width:clamp(130px,17vw,190px);height:clamp(130px,17vw,190px);border:2px solid #d6b66b;border-radius:50%;display:grid;place-items:center;color:#f3dda0;font:600 clamp(65px,9vw,95px) "Cormorant Garamond",Georgia,serif;text-shadow:0 0 25px #d6b66b88;box-shadow:0 0 0 12px #d6b66b12,0 0 55px #d6b66b33,inset 0 0 30px #d6b66b22}.art-caption{position:absolute;bottom:18px;font-size:7px;letter-spacing:.24em;color:#9b956f}
+.feature-copy{position:relative;z-index:1;align-self:center;min-width:0}.live-label{display:inline-flex;align-items:center;gap:8px;color:#f3dda0;font-size:8px;font-weight:800;letter-spacing:.18em;border:1px solid #d6b66b88;padding:8px 11px;border-radius:3px}.live-label:before{content:"";width:6px;height:6px;background:#d6b66b;border-radius:50%;box-shadow:0 0 10px #d6b66b}.feature-copy h2{font:600 clamp(35px,5vw,56px)/.92 "Cormorant Garamond",Georgia,serif;margin:18px 0 9px;color:#fff0c9}.feature-copy>p{font-size:10px;line-height:1.8;color:#aebbb0;margin:0 0 20px}.data-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:16px 0}.data-box{padding:11px;border:1px solid #d6b66b44;background:#03090699;border-radius:5px;min-width:0}.data-box label{display:block;color:#d6b66b;font-size:7px;font-weight:800;letter-spacing:.16em;margin-bottom:7px}.data-value{font-size:10px;color:#e5dfca;overflow-wrap:anywhere}.pending{color:#839084;font-style:italic}.ca-box{padding:13px;border:1px solid #d6b66b66;background:#030906bb;border-radius:6px}.ca-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}.ca-head label{color:#d6b66b;font-size:8px;font-weight:800;letter-spacing:.17em}.copy-btn{border:1px solid #8f7542;background:transparent;color:#f3dda0;padding:5px 8px;border-radius:3px;font-size:7px;font-weight:800;letter-spacing:.1em;cursor:pointer}.ca-value{font:10px/1.6 monospace;color:#d6d4c8;overflow-wrap:anywhere}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.action{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 17px;border-radius:4px;font-size:8px;font-weight:800;letter-spacing:.14em}.action.primary{background:linear-gradient(110deg,#9c742d,#f3dda0,#b58a3d);color:#151006}.action.secondary{border:1px solid #8f7542;color:#e4ca8a}.action.disabled{border:1px solid #536156;color:#7c897e;cursor:not-allowed}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:42px 2px 16px}.section-head h2{font:500 clamp(27px,4vw,36px) "Cormorant Garamond",Georgia,serif;margin:0;color:#f2e4bd}.section-head span{font-size:7px;letter-spacing:.17em;color:#a99460;text-align:right}
+.coin-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.coin-card{padding:17px;border:1px solid #d6b66b42;border-radius:10px;background:linear-gradient(145deg,#102319,#07100b);min-width:0;position:relative;transition:transform .22s,border-color .22s,box-shadow .22s}.coin-card:hover{transform:translateY(-4px);border-color:#d6b66b99;box-shadow:0 14px 32px #0007}.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.coin-icon{width:44px;height:44px;border:1px solid #d6b66b77;border-radius:50%;display:grid;place-items:center;color:#d6b66b;font:23px Georgia,serif;background:radial-gradient(circle,#d6b66b22,transparent)}.card-status{font-size:7px;letter-spacing:.12em;color:#a99460}.coin-card h3{font:600 25px "Cormorant Garamond",Georgia,serif;margin:0 0 4px;color:#f2e4bd}.ticker{font-size:8px;letter-spacing:.12em;color:#d6b66b;font-weight:800}.coin-card p{font-size:9px;color:#87968a;line-height:1.7;margin:10px 0 14px}.mini-ca{font:8px/1.5 monospace;color:#9ca99c;overflow-wrap:anywhere;padding-top:10px;border-top:1px solid #d6b66b22}.card-link{display:inline-block;margin-top:13px;color:#f3dda0;font-size:8px;font-weight:800;letter-spacing:.13em}
+.notice{margin:23px auto 0;max-width:850px;text-align:center;color:#819084;font-size:8px;line-height:1.9}.notice strong{color:#d6b66b}.footer{text-align:center;padding:28px 20px 45px;color:#718276;font-size:8px;letter-spacing:.2em}.footer b{color:var(--gold);font-weight:500}
+@media(max-width:760px){.featured{grid-template-columns:1fr}.feature-art{min-height:230px}.coin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.topbar{padding:17px 20px}.brand{font-size:8px}.brand img{width:34px;height:34px}.hero{padding-top:32px}.board{width:92vw}.coin-grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column;gap:5px}.section-head span{text-align:left}.data-grid{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="./index.html"><img src="./assets/images/logo.png" alt="Bank of Spanky"><span>BANK OF SPANKY</span></a>
+<a class="back" href="./vault.html">← BACK TO THE VAULT</a>
+</header>
+<section class="hero">
+<div class="eyebrow">BANK OF SPANKY · SOLANA LAUNCHPAD</div>
+<h1>SPANKY COIN BOARD</h1>
+<p>THE SPANKY LAUNCHPAD DIRECTORY. Discover the coins, check the mint address and open the original Pump.fun listing. Verify every token before trading.</p>
+</section>
+<main class="board">
+<section class="featured" aria-labelledby="featured-title">
+<div class="feature-art"><div class="coin-emblem">S</div><div class="art-caption">FEATURED SPANKY LAUNCH</div></div>
+<div class="feature-copy">
+<span class="live-label">FEATURED COIN · AWAITING VERIFIED DETAILS</span>
+<h2 id="featured-title">CURRENT SPANKY COIN</h2>
+<p>The latest highlighted launch from the Spanky universe. Once its details are confirmed, this space will show the coin artwork, ticker, mint address and direct trading destination.</p>
+<div class="data-grid">
+<div class="data-box"><label>TICKER</label><div class="data-value pending">To be announced</div></div>
+<div class="data-box"><label>NETWORK</label><div class="data-value">SOLANA</div></div>
+</div>
+<div class="ca-box">
+<div class="ca-head"><label>CONTRACT / MINT ADDRESS</label><button class="copy-btn" type="button" disabled>COPY CA</button></div>
+<div class="ca-value pending">Verified mint address will appear here</div>
+</div>
+<div class="actions"><span class="action disabled">PUMP.FUN LINK COMING SOON</span></div>
+</div>
+</section>
+<div class="section-head"><h2>ALL SPANKY LAUNCHES</h2><span>COIN DIRECTORY · VERIFIED LINKS ONLY</span></div>
+<section class="coin-grid" aria-label="Spanky coin listings">
+<article class="coin-card"><div class="card-top"><span class="coin-icon">✦</span><span class="card-status">LISTING SLOT 02</span></div><h3>SPANKY COIN</h3><div class="ticker">TICKER PENDING</div><p>Coin information will be published after its launch details are confirmed.</p><div class="mini-ca">MINT: ADDRESS PENDING</div><span class="card-link">PUMP.FUN LINK PENDING</span></article>
+<article class="coin-card"><div class="card-top"><span class="coin-icon">♛</span><span class="card-status">LISTING SLOT 03</span></div><h3>SPANKY COIN</h3><div class="ticker">TICKER PENDING</div><p>Coin information will be published after its launch details are confirmed.</p><div class="mini-ca">MINT: ADDRESS PENDING</div><span class="card-link">PUMP.FUN LINK PENDING</span></article>
+<article class="coin-card"><div class="card-top"><span class="coin-icon">◈</span><span class="card-status">LISTING SLOT 04</span></div><h3>SPANKY COIN</h3><div class="ticker">TICKER PENDING</div><p>Coin information will be published after its launch details are confirmed.</p><div class="mini-ca">MINT: ADDRESS PENDING</div><span class="card-link">PUMP.FUN LINK PENDING</span></article>
+<article class="coin-card"><div class="card-top"><span class="coin-icon">☼</span><span class="card-status">LISTING SLOT 05</span></div><h3>SPANKY COIN</h3><div class="ticker">TICKER PENDING</div><p>Coin information will be published after its launch details are confirmed.</p><div class="mini-ca">MINT: ADDRESS PENDING</div><span class="card-link">PUMP.FUN LINK PENDING</span></article>
+<article class="coin-card"><div class="card-top"><span class="coin-icon">⌘</span><span class="card-status">LISTING SLOT 06</span></div><h3>SPANKY COIN</h3><div class="ticker">TICKER PENDING</div><p>Coin information will be published after its launch details are confirmed.</p><div class="mini-ca">MINT: ADDRESS PENDING</div><span class="card-link">PUMP.FUN LINK PENDING</span></article>
+<article class="coin-card"><div class="card-top"><span class="coin-icon">✧</span><span class="card-status">LISTING SLOT 07</span></div><h3>SPANKY COIN</h3><div class="ticker">TICKER PENDING</div><p>Coin information will be published after its launch details are confirmed.</p><div class="mini-ca">MINT: ADDRESS PENDING</div><span class="card-link">PUMP.FUN LINK PENDING</span></article>
+</section>
+<p class="notice"><strong>TRADE SAFELY:</strong> Token names, tickers and artwork can be copied. Always compare the full mint address with a trusted official Spanky source before trading. This directory is informational and is not a recommendation to buy or sell.</p>
+</main>
+<footer class="footer">BANK OF SPANKY &nbsp; • &nbsp; <b>THE SPANKY UNIVERSE</b> &nbsp; • &nbsp; BUILT DIFFERENT.</footer>
+</body>
+</html>
