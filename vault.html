@@ -84,24 +84,24 @@ h1{font:500 clamp(42px,7vw,82px)/.94 "Cormorant Garamond",Georgia,serif;letter-s
 .footer{text-align:center;padding:30px 20px 48px;color:#718276;font-size:8px;letter-spacing:.2em}
 .footer b{color:var(--gold);font-weight:500}
 
-/* MINIMAL SPANKY UNIVERSE SOCIAL STRIP */
-.social-hub{width:min(760px,calc(100% - 36px));margin:15px auto 0;padding:5px 8px 8px;position:relative;background:transparent;border:0;border-radius:0;box-shadow:none;color:#d6b66b}
-.social-hub:before{content:"";display:block;width:min(220px,45%);height:1px;margin:0 auto 9px;background:linear-gradient(90deg,transparent,#d6b66b99,transparent)}
-.social-hub-head{text-align:center;margin:0 0 8px}
-.social-hub-kicker{display:block;font-size:7px;letter-spacing:.32em;font-weight:600;color:#a99460;opacity:.9}
+/* GOLD SPANKY UNIVERSE NAVIGATION BAR */
+.social-hub{width:min(980px,calc(100% - 36px));margin:22px auto 0;padding:7px 18px;position:relative;background:linear-gradient(105deg,#9c742d 0%,#d6b66b 22%,#f5e1a6 50%,#c39a4b 78%,#896321 100%);border:1px solid #f3dfa2;border-radius:4px;box-shadow:0 8px 28px #0007,0 0 24px #d6b66b22,inset 0 1px #fff9;color:#102016}
+.social-hub:before{display:none}
+.social-hub-head{display:none}
+.social-hub-kicker{display:none}
 .social-hub-title{display:none}
-.social-links{display:flex;justify-content:center;align-items:center;gap:clamp(22px,5vw,48px);flex-wrap:wrap}
-.social-link{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:42px;padding:2px 4px;border:0;border-radius:0;background:transparent;color:#d6b66b;box-shadow:none;transition:transform .2s ease,color .2s ease,filter .2s ease}
-.social-link:hover{transform:translateY(-3px);color:#ffe5a0;filter:drop-shadow(0 0 8px #d6b66b66)}
-.social-link svg{display:block;width:29px;height:29px;flex:0 0 29px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.social-link .social-wordmark{font-size:6px;font-weight:700;letter-spacing:.15em;color:#b9a778}
-.social-link.discord{color:#a78bfa;background:transparent;border:0;box-shadow:none}
-.social-link.discord:hover{color:#c4b5fd;filter:drop-shadow(0 0 9px #8b5cf688)}
+.social-links{display:flex;justify-content:space-evenly;align-items:center;gap:clamp(14px,3vw,34px);flex-wrap:nowrap}
+.social-link{position:relative;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:8px;min-width:0;padding:5px 7px;border:0;border-radius:0;background:transparent;color:#102016;box-shadow:none;transition:transform .2s ease,color .2s ease,filter .2s ease}
+.social-link:hover{transform:translateY(-2px);color:#000;filter:drop-shadow(0 2px 4px #fff8)}
+.social-link svg{display:block;width:27px;height:27px;flex:0 0 27px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.social-link .social-wordmark{font-size:8px;font-weight:800;letter-spacing:.12em;color:#182317}
+.social-link.discord{color:#263c72;background:transparent;border:0;box-shadow:none}
+.social-link.discord:hover{color:#172b5c;filter:drop-shadow(0 2px 4px #fff8)}
 .social-link.discord svg{fill:currentColor;stroke:none}
-.social-link.soon{opacity:.78;cursor:default}
+.social-link.soon{opacity:.72;cursor:default}
 .social-link.soon:hover{transform:none;filter:none}
-.social-link .soon-label{display:block;font-size:5px;letter-spacing:.12em;color:#a99460;margin-top:0}
-@media(max-width:560px){.social-hub{width:94vw;margin-top:12px;padding:4px 4px 7px}.social-links{gap:clamp(14px,5vw,25px)}.social-link{min-width:36px;padding:2px}.social-link svg{width:27px;height:27px;flex-basis:27px}.social-link .social-wordmark{font-size:5px}.social-link.discord{grid-column:auto}}
+.social-link .soon-label{display:block;font-size:6px;letter-spacing:.1em;color:#473719;margin-left:-5px;margin-top:12px}
+@media(max-width:560px){.social-hub{width:calc(100% - 20px);margin-top:17px;padding:6px 5px}.social-links{justify-content:space-around;gap:2px}.social-link{flex-direction:column;gap:3px;padding:4px 2px}.social-link svg{width:24px;height:24px;flex-basis:24px}.social-link .social-wordmark{font-size:5px;letter-spacing:.08em}.social-link .soon-label{font-size:5px;margin:0}}
 @media(max-width:900px){.map-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}.vault-core{grid-column:1/-1;grid-row:1;min-height:420px}.pos-a,.pos-b,.pos-c,.pos-d,.pos-e,.pos-f{grid-column:auto;grid-row:auto}.extra-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.topbar{padding:18px 20px}.brand{font-size:8px}.brand img{width:34px;height:34px}.intro{padding-top:20px}.map-wrap{width:92vw;margin-top:28px}.map-grid{grid-template-columns:1fr;gap:12px}.vault-core{grid-column:1;min-height:370px;grid-row:auto}.node{min-height:112px;padding:12px}.node-media{width:104px;height:104px;flex-basis:104px}.extra-grid{grid-template-columns:1fr 1fr;gap:10px}.extra-grid .node h2{font-size:20px}.extra-grid .node p{font-size:8px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
