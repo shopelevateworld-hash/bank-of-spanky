@@ -221,7 +221,7 @@
 const KEY='bos_x_planner_v1';
 const SETTINGS='bos_x_planner_settings_v1';
 let cadence={version:2,slotOne:'09:00',slotTwo:'11:30',slotThree:'13:30',slotFour:'16:00',slotFive:'19:00',slotSix:'21:00',dailyTarget:6,timeZone:'Europe/Lisbon'};
-const CATS=['Financial Education','Magazine','Degen Humor','Crypto Culture','Bank of Spanky Universe','Community & Engagement','Building / Behind the Scenes','NFT Hype — NYM Collection','The Bank','Money System','Blockchain Pillars','NFT Vault','Spanky Army','DEADS Community','Merch Vault','Spanky Humor'];
+const CATS=['Financial Education','Magazine','Degen Humor','Crypto Culture','CT Hype','Bank of Spanky Universe','Community & Engagement','Building / Behind the Scenes','NFT Hype — NYM Collection','The Bank','Money System','Blockchain Pillars','NFT Vault','Spanky Army','DEADS Community','Merch Vault','Spanky Humor'];
 const $=id=>document.getElementById(id);
 const zone=Intl.DateTimeFormat().resolvedOptions().timeZone||'Local time';
 $('localZone').textContent='PLANNING TIMEZONE: '+(cadence.timeZone||'Europe/Lisbon');
@@ -260,7 +260,7 @@ function connectCommunity(){const current=localStorage.getItem(COMMUNITY_TOKEN_K
 function save(){localStorage.setItem(KEY,JSON.stringify(posts));render();queueCommunityPublish()}
 function seed(){posts=[];localStorage.setItem(KEY,JSON.stringify(posts))}
 function statusName(s){return ({draft:'Draft',approval:'Needs approval',ready:'Approved / ready',published:'Published manually'})[s]||s}
-function catColor(c){return ({'Financial Education':'#e6bd6c','Magazine':'#b7bec9','Degen Humor':'#ba91e8','Crypto Culture':'#80a9df','Bank of Spanky Universe':'#d3ad63','Community & Engagement':'#83bc91','Building / Behind the Scenes':'#6bbab3','NFT Hype — NYM Collection':'#f28c28','The Bank':'#e6bd6c','Money System':'#8fb4d8','Blockchain Pillars':'#a8c7a0','NFT Vault':'#c5a1e8','Spanky Army':'#e49b87','DEADS Community':'#a7a0bd','Merch Vault':'#e5d5a0','Spanky Humor':'#e2a0c1'})[c]||'#c49a52'}
+function catColor(c){return ({'Financial Education':'#e6bd6c','Magazine':'#b7bec9','Degen Humor':'#ba91e8','Crypto Culture':'#80a9df','CT Hype':'#63b7ff','Bank of Spanky Universe':'#d3ad63','Community & Engagement':'#83bc91','Building / Behind the Scenes':'#6bbab3','NFT Hype — NYM Collection':'#f28c28','The Bank':'#e6bd6c','Money System':'#8fb4d8','Blockchain Pillars':'#a8c7a0','NFT Vault':'#c5a1e8','Spanky Army':'#e49b87','DEADS Community':'#a7a0bd','Merch Vault':'#e5d5a0','Spanky Humor':'#e2a0c1'})[c]||'#c49a52'}
 function catBg(c){let h=catColor(c).replace('#','');let r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return 'rgba('+r+','+g+','+b+',.13)'}
 function postColor(p){return p&&p.orangeCard?'#ffb45c':catColor(p.category)}
 function postBg(p){return p&&p.orangeCard?'#f28c28':catBg(p.category)}
@@ -695,7 +695,42 @@ $('igResetWeek').onclick=()=>{const key=igWeekKey();if(!confirm('Reset all Insta
 $('igLoadWeek').onclick=()=>{const start=igWeekStart(igWeekKey());const existing=igWeeklyBlueprint.some((item,index)=>{const d=new Date(start);d.setDate(d.getDate()+index);return igPosts.some(p=>p.id==='ig_week_'+isoDate(d))});if(existing&&!confirm('Some weekly-plan drafts already exist. Update matching drafts for this week?'))return;let added=0,updated=0;igWeeklyBlueprint.forEach((item,index)=>{const d=new Date(start);d.setDate(d.getDate()+index);const date=isoDate(d),idv='ig_week_'+date;const record={id:idv,date,pillar:item.pillar,format:item.format,status:'Draft',concept:item.concept,caption:item.caption,visual:item.visual,cta:item.cta,updatedAt:new Date().toISOString(),weeklyPlan:true};const at=igPosts.findIndex(p=>p.id===idv);if(at>=0){igPosts[at]=record;updated++}else{igPosts.unshift(record);added++}});saveIGPosts();$('igWeekStatus').textContent=added+' new drafts added; '+updated+' existing weekly drafts updated. Nothing has been published.'};
 $('igWeekDate').value=isoDate(new Date());renderIgWeek();
 
-load();importDec9To20Plan();enrichDec9To20VisualPrompts();$('timezoneSelect').value=cadence.timeZone||'Europe/Lisbon';fillCats();render();$('categoryLegend').innerHTML=CATS.map(c=>'<span style="color:'+catColor(c)+';border-color:'+catColor(c)+'">'+esc(c)+'</span>').join('');
+
+function importCTHypeCampaign(){
+const markerKey='bos_ct_hype_campaign_2026_12_v1';
+if(localStorage.getItem(markerKey)==='1')return 0;
+const ca='Bj8R3GJpPWUw1AvfCj1dMKAjZkrVUBD7mKLMQoDppump';
+const ideas=[
+"SPANKY launched $CT and the coconut has entered the chat. 🥥🐂 Stake if you choose, chase eligible staking rewards, and keep the memes flowing. Sell button? We put it on vacation. 😂\\nCA: "+ca,
+"BREAKING: $CT degens have replaced financial planning with memes, community and a staking tab. 😭 Eligible staking rewards depend on the live rules—read them before jumping in.\\nCA: "+ca,
+"$CT CHECK: wallet? checked. memes? loaded. staking? your call. SPANKY's degen coin is officially on the timeline. 🐂💙\\nCA: "+ca,
+"The $CT strategy: make memes, back the community, and let the sell button collect dust (your tokens, your decision). Stake only after checking the terms. 🥥\\nCA: "+ca,
+"SPANKY said bring the memes. The degens brought a coconut. Now $CT is here. 🥥😂 Explore the staking setup and verify the rules before participating.\\nCA: "+ca,
+"A normal coin has a roadmap. $CT has a coconut, a SPANKY and a timeline full of degeneracy. 🐂🥥 Eligible staking rewards? Check the live program details.\\nCA: "+ca,
+"Reminder from the $CT department: no panic, no promises, just memes, community and optional staking. DYOR, verify the contract, and never risk what you can't afford.\\nCA: "+ca
+];
+const briefs=[
+"Create a square meme-style BANK OF SPANKY visual: SPANKY beside a ridiculous golden coconut, electric-blue $CT glow, deep navy and gold luxury meme aesthetic, playful internet-native energy.",
+"Create a square crypto meme visual: a degen desk with too many browser tabs, a tiny coconut mascot and a glowing blue staking panel; BANK OF SPANKY black, navy and gold styling.",
+"Create a bold square $CT community visual: SPANKY pointing at a glowing electric-blue coin emblem, dark navy backdrop, gold highlights, funny confident expression, clean composition.",
+"Create a square meme visual of a dusty red sell button behind a velvet rope while SPANKY celebrates beside a blue-lit coconut; keep it clearly humorous, not financial advice.",
+"Create a playful square campaign visual: SPANKY and a crew of cartoon degens presenting a coconut like a priceless trophy, electric-blue accents and premium gold details.",
+"Create a square visual mixing a classic roadmap scroll with a ridiculous coconut mascot and a glowing blue $CT symbol; premium black-and-gold BANK OF SPANKY meme style.",
+"Create a square community-safety meme visual: SPANKY checking a contract address with a magnifying glass, electric-blue glow, gold vault details, clear focus on verify-before-you-act."
+];
+const start=new Date();start.setHours(12,0,0,0);
+let added=0;
+ideas.forEach((copy,i)=>{
+const d=new Date(start);d.setDate(d.getDate()+i);
+posts.push({id:id(),category:'CT Hype',style:'$CT Degen Hype',copy,format:'1:1 square',brief:briefs[i],status:'draft',date:isoDate(d),time:'18:00',createdAt:new Date().toISOString(),actualAt:'',generated:true,ctHype:true});
+added++;
+});
+localStorage.setItem(markerKey,'1');
+if(added)save();
+return added;
+}
+
+load();importDec9To20Plan();importCTHypeCampaign();enrichDec9To20VisualPrompts();$('timezoneSelect').value=cadence.timeZone||'Europe/Lisbon';fillCats();render();$('categoryLegend').innerHTML=CATS.map(c=>'<span style="color:'+catColor(c)+';border-color:'+catColor(c)+'">'+esc(c)+'</span>').join('');
 })();
 </script>
 </body></html>
