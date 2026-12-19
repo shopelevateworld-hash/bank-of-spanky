@@ -27,6 +27,39 @@ header{height:78px;display:flex;align-items:center;justify-content:space-between
 @media(max-width:850px){nav{display:none}.hero{grid-template-columns:1fr;padding:60px 0 45px;gap:10px}.hero-copy{text-align:center}.hero-copy p{margin-left:auto;margin-right:auto}.hero-actions,.price-line{justify-content:center}.hero-art{min-height:480px}.value-grid{grid-template-columns:repeat(2,1fr)}.value-intro{display:block}.showcase-grid{grid-template-columns:repeat(2,1fr)}.footer-top{grid-template-columns:1fr}.ecosystem-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.wrap{width:min(100% - 30px,1200px)}header{height:66px}.brand{font-size:8px}.brand img{width:34px;height:34px}.hero{min-height:auto;padding:54px 0 35px}.hero h1{font-size:60px}.new-price{font-size:94px}.hero-art{min-height:430px}.book{transform:scale(.88) rotateY(-17deg) rotateZ(-4deg)}.section{padding:72px 0}.value-grid{grid-template-columns:1fr}.value-card{min-height:225px}.value-summary{grid-template-columns:1fr;padding:25px}.entry-price{text-align:left}.vault-hero-image{height:270px}.showcase{min-height:auto}.showcase-inner{padding:75px 0}.showcase-grid{grid-template-columns:1fr 1fr}.showcase-card{height:155px}.form-grid{grid-template-columns:1fr}.field.full,.responsibility,.form-submit{grid-column:1}.register-panel{padding:25px 18px}.service summary{padding:17px 14px;grid-template-columns:35px 1fr auto;gap:10px}.service-icon{width:34px;height:34px}.service-title b{font-size:20px}.service-body{padding:0 16px 18px 59px}.footer-brand h2{font-size:28px}.footer-nav{gap:13px}.footer-bottom{align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* White-and-gold luxury horizontal benefits presentation */
+#included{background:linear-gradient(135deg,#fffdf7 0%,#f5f0e3 48%,#fff 100%);color:#101a2b;border-top:1px solid #d9bd72;border-bottom:1px solid #d9bd72;padding:105px 0;position:relative}
+#included:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background:radial-gradient(ellipse at 8% 12%,#d4af3733,transparent 36%),repeating-linear-gradient(135deg,transparent 0 100px,#b9953210 101px,transparent 102px 200px)}
+#included .value-wrap{width:min(1120px,calc(100% - 44px));margin:0 auto;position:relative;z-index:1}
+#included .value-intro{display:grid;grid-template-columns:1.15fr .85fr;align-items:end;gap:38px;margin-bottom:35px}
+#included .section-head{max-width:none}
+#included .kicker{color:#98721d}
+#included .section-head h2{color:#101a2b}
+#included .section-head h2 .gold{color:#a77d1f}
+#included .section-head p,#included .value-intro>p{color:#5b6471}
+#included .value-intro>p{font-size:11px;line-height:1.9;border-left:1px solid #c6a34d;padding:4px 0 4px 22px;margin:0 0 8px}
+#included .benefit-list{border-top:1px solid #c5a24d}
+#included .benefit-row{display:grid;grid-template-columns:46px minmax(0,1fr) 170px;gap:22px;align-items:center;padding:25px 22px;border-bottom:1px solid #d8cba9;background:linear-gradient(90deg,#fffefa,#f8f4e9 55%,#fffefa);transition:background .25s,transform .25s,box-shadow .25s}
+#included .benefit-row:hover{background:#fff;transform:translateX(4px);box-shadow:0 9px 28px #78602a12}
+#included .benefit-check{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;border:1px solid #b58b2c;background:linear-gradient(145deg,#fff8df,#ead59a);color:#765510;font:700 20px var(--sans);box-shadow:inset 0 1px #fff}
+#included .benefit-number{font-size:8px;letter-spacing:.2em;font-weight:900;color:#9b7729;margin-bottom:6px}
+#included .benefit-copy h3{font:600 26px/1.05 var(--serif);color:#14213a;margin:0 0 7px}
+#included .benefit-copy p{max-width:740px;color:#606b7a;font-size:10px;line-height:1.8;margin:0}
+#included .benefit-price{text-align:right;border-left:1px solid #d8cba9;padding-left:18px}
+#included .benefit-price strong{display:block;color:#9b741d;font:700 35px/.95 var(--serif);white-space:nowrap}
+#included .benefit-price span{display:block;color:#8a806b;font-size:7px;font-weight:900;letter-spacing:.13em;margin-top:7px}
+#included .value-summary{border:1px solid #b68a2a;background:linear-gradient(110deg,#0b1d3a,#142b4a 62%,#07152e);box-shadow:0 18px 45px #111a2b20}
+#included .summary-label{color:#d9c68e}
+#included .summary-number{color:#ffe6a0}
+#included .entry-price{color:#fff0b4}
+#included .entry-price small{color:#c8d1df}
+#included .checkout-notice{border-color:#d4b65f;background:#fffaf0;color:#626a75}
+#included .checkout-notice strong{color:#89651a}
+#included .value-disclaimer{color:#777363}
+#included .gold-btn{box-shadow:0 9px 25px #9b741d2a}
+@media(max-width:760px){#included .value-intro{grid-template-columns:1fr;gap:8px}#included .value-intro>p{border-left:0;border-top:1px solid #d8cba9;padding:13px 0 0}#included .benefit-row{grid-template-columns:38px minmax(0,1fr) 112px;gap:13px;padding:21px 12px}#included .benefit-copy h3{font-size:22px}#included .benefit-price{padding-left:10px}#included .benefit-price strong{font-size:27px}#included .benefit-price span{font-size:6px}}
+@media(max-width:480px){#included .value-wrap{width:calc(100% - 28px)}#included .benefit-row{grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start}#included .benefit-check{width:28px;height:28px;font-size:16px}#included .benefit-copy h3{font-size:21px}#included .benefit-price{grid-column:2;text-align:left;border-left:0;border-top:1px solid #e1d6bb;padding:10px 0 0;display:flex;align-items:baseline;gap:10px}#included .benefit-price strong{font-size:29px}#included .benefit-price span{margin:0}}
 </style>
 </head>
 <body>
@@ -54,22 +87,24 @@ header{height:78px;display:flex;align-items:center;justify-content:space-between
 
 <!-- 02 / VALUE STACK -->
 <section class="section" id="included">
+<div class="value-wrap">
 <div class="value-intro">
 <div class="section-head" style="margin:0"><div class="kicker">02 / THE ACCESS PACKAGE</div><h2>WHAT DO YOU GET<br><span class="gold">WITH YOUR BOOK?</span></h2><p>The book introduces the BoS philosophy. The wider package is designed to point you toward the ecosystem's projects, community and digital experiences. Each valuation below is an editable proposal—not a verified price or a promise of benefits until the final package terms are published.</p></div>
 <p>Six proposed components. One clear entry point. The exact access rights, eligibility rules and delivery schedule must be confirmed before sale.</p>
 </div>
-<div class="value-grid">
-<article class="value-card reveal"><div class="value-icon">Ⅰ</div><h3>BoS Book / Foundational Knowledge</h3><p>An introduction to the Bank of Spanky vision, including the New Monetary Paradigm and the proposed Blockchain Pillar System. Final edition, format and chapter list remain to be confirmed.</p><div class="value-tag">$70 <span class="tag-note">ILLUSTRATIVE VALUE</span></div></article>
-<article class="value-card reveal"><div class="value-icon">Ⅱ</div><h3>BoS NFT Access</h3><p>NOT YOUR MONEY digital collectibles are part of the BoS community identity. NFT ownership and any holder utility are subject to the collection's published terms; this book purchase does not itself mint or transfer an NFT.</p><div class="value-tag">$530 <span class="tag-note">ILLUSTRATIVE VALUE</span></div></article>
-<article class="value-card reveal"><div class="value-icon">Ⅲ</div><h3>Bank of Spanky Services Access</h3><p>A guided introduction to BoS destinations such as the official store, digital experiences, educational resources and project pages. Access to a website or service is not regulated banking.</p><div class="value-tag">$1,500 <span class="tag-note">ILLUSTRATIVE VALUE</span></div></article>
-<article class="value-card reveal"><div class="value-icon">Ⅳ</div><h3>Treasury Vault Access</h3><p>Entry to the BoS Vault portal and its curated ecosystem destinations. The Vault is a digital information and experience hub—not a deposit account, custody service or claim that customer funds are held there.</p><div class="value-tag">$2,000 <span class="tag-note">ILLUSTRATIVE VALUE</span></div></article>
-<article class="value-card reveal"><div class="value-icon">Ⅴ</div><h3>Exclusive Membership Experiences</h3><p>Community participation, member-oriented content and digital experiences where separately announced and eligibility requirements are met. Specific entitlements and timing are subject to confirmation.</p><div class="value-tag">$1,000 <span class="tag-note">ILLUSTRATIVE VALUE</span></div></article>
-<article class="value-card reveal"><div class="value-icon">Ⅵ</div><h3>Additional Ecosystem Benefits</h3><p>Further BoS educational, cultural and digital experiences as they become available. This allocation does not promise unannounced products, rewards, token distributions or financial benefits.</p><div class="value-tag">$500 <span class="tag-note">ILLUSTRATIVE VALUE</span></div></article>
+<div class="benefit-list">
+<article class="benefit-row reveal"><div class="benefit-check" aria-hidden="true">✓</div><div class="benefit-copy"><div class="benefit-number">01 / FOUNDATIONAL KNOWLEDGE</div><h3>BoS Book / Foundational Knowledge</h3><p>An introduction to the Bank of Spanky vision, including the New Monetary Paradigm and the proposed Blockchain Pillar System. Final edition, format and chapter list remain to be confirmed.</p></div><div class="benefit-price"><strong>$70</strong><span>ILLUSTRATIVE VALUE</span></div></article>
+<article class="benefit-row reveal"><div class="benefit-check" aria-hidden="true">✓</div><div class="benefit-copy"><div class="benefit-number">02 / DIGITAL COLLECTIBLES</div><h3>BoS NFT Access</h3><p>NOT YOUR MONEY digital collectibles are part of the BoS community identity. NFT ownership and any holder utility are subject to the collection's published terms; this book purchase does not itself mint or transfer an NFT.</p></div><div class="benefit-price"><strong>$530</strong><span>ILLUSTRATIVE VALUE</span></div></article>
+<article class="benefit-row reveal"><div class="benefit-check" aria-hidden="true">✓</div><div class="benefit-copy"><div class="benefit-number">03 / ECOSYSTEM SERVICES</div><h3>Bank of Spanky Services Access</h3><p>A guided introduction to BoS destinations such as the official store, digital experiences, educational resources and project pages. Access to a website or service is not regulated banking.</p></div><div class="benefit-price"><strong>$1,500</strong><span>ILLUSTRATIVE VALUE</span></div></article>
+<article class="benefit-row reveal"><div class="benefit-check" aria-hidden="true">✓</div><div class="benefit-copy"><div class="benefit-number">04 / DIGITAL VAULT EXPERIENCE</div><h3>Treasury Vault Access</h3><p>Entry to the BoS Vault portal and its curated ecosystem destinations. The Vault is a digital information and experience hub—not a deposit account, custody service or claim that customer funds are held there.</p></div><div class="benefit-price"><strong>$2,000</strong><span>ILLUSTRATIVE VALUE</span></div></article>
+<article class="benefit-row reveal"><div class="benefit-check" aria-hidden="true">✓</div><div class="benefit-copy"><div class="benefit-number">05 / COMMUNITY & MEMBERSHIP</div><h3>Exclusive Membership Experiences</h3><p>Community participation, member-oriented content and digital experiences where separately announced and eligibility requirements are met. Specific entitlements and timing are subject to confirmation.</p></div><div class="benefit-price"><strong>$1,000</strong><span>ILLUSTRATIVE VALUE</span></div></article>
+<article class="benefit-row reveal"><div class="benefit-check" aria-hidden="true">✓</div><div class="benefit-copy"><div class="benefit-number">06 / FUTURE EXPERIENCES</div><h3>Additional Ecosystem Benefits</h3><p>Further BoS educational, cultural and digital experiences as they become available. This allocation does not promise unannounced products, rewards, token distributions or financial benefits.</p></div><div class="benefit-price"><strong>$500</strong><span>ILLUSTRATIVE VALUE</span></div></article>
 </div>
 <div class="value-summary reveal" id="checkout"><div><div class="summary-label">TOTAL PACKAGE VALUE · PROPOSED ILLUSTRATIVE ALLOCATION</div><div class="summary-number">$5,600</div></div><div class="entry-price"><small>YOUR ENTRY PRICE</small>ONLY $70</div></div>
 <div class="checkout-notice"><strong>SECURE CHECKOUT NOT CONNECTED YET.</strong> The $70 offer is displayed as requested, but this page does not currently accept payment. Connect the official payment provider and confirm the final edition, delivery terms and package entitlements before publishing a live purchase flow.</div>
 <p class="value-disclaimer">Valuation transparency: the six allocations are supplied as proposed editable reference values. They are not appraisals, retail prices, independently verified market values or guaranteed resale values. Actual package contents and access conditions must be published before payment is accepted. NFTs and digital assets can fluctuate in value and may lose value; no return is promised.</p>
 <div style="text-align:center;margin-top:28px"><a class="gold-btn" href="#checkout"><span>CLAIM YOUR BoS BOOK NOW</span><b>↗</b></a></div>
+</div>
 </section>
 
 <!-- 03 / LUXURY ECOSYSTEM SHOWCASE -->
