@@ -84,6 +84,15 @@ header{height:78px;display:flex;align-items:center;justify-content:space-between
 #included .benefit-explanation{padding:0 42px 20px 12px;font-size:10px}
 }
 
+
+/* Simple access-package checklist: gold check, service name, right-aligned value */
+#included .benefit-list{border-top:1px solid #c5a24d}
+#included .package-line{display:grid;grid-template-columns:58px minmax(0,1fr) 150px;align-items:center;gap:18px;min-height:88px;padding:17px 22px;border-bottom:1px solid #d8cba9;background:linear-gradient(90deg,#fffefa,#f8f4e9 55%,#fffefa);transition:background .2s}
+#included .package-line:hover{background:#fff}
+#included .package-check{display:grid;place-items:center;width:48px;height:48px;color:#b58b2c;font:900 48px/1 Arial,sans-serif;text-shadow:0 2px 0 #f2dfaa,0 4px 12px #9b741d35}
+#included .package-name{font:600 25px/1.15 var(--serif);color:#172238}
+#included .package-price{text-align:right;color:#92701f;font:600 32px/1 var(--serif);white-space:nowrap}
+@media(max-width:600px){#included .package-line{grid-template-columns:42px minmax(0,1fr) 82px;gap:10px;min-height:76px;padding:14px 10px}#included .package-check{width:38px;height:38px;font-size:39px}#included .package-name{font-size:19px}#included .package-price{font-size:24px}}
 </style>
 </head>
 <body>
@@ -117,12 +126,12 @@ header{height:78px;display:flex;align-items:center;justify-content:space-between
 <p>Six proposed components. One clear entry point. The exact access rights, eligibility rules and delivery schedule must be confirmed before sale.</p>
 </div>
 <div class="benefit-list">
-<details class="benefit-accordion reveal" open><summary><span class="benefit-number">01 / FOUNDATIONAL KNOWLEDGE</span><span class="benefit-heading">BoS Book / Foundational Knowledge</span><span class="benefit-price"><strong>$70</strong><small>ILLUSTRATIVE VALUE</small></span><span class="benefit-toggle" aria-hidden="true"></span></summary><div class="benefit-explanation">An introduction to the Bank of Spanky vision, including the New Monetary Paradigm and the proposed Blockchain Pillar System. Final edition, format and chapter list remain to be confirmed.</div></details>
-<details class="benefit-accordion reveal"><summary><span class="benefit-number">02 / DIGITAL COLLECTIBLES</span><span class="benefit-heading">BoS NFT Access</span><span class="benefit-price"><strong>$530</strong><small>ILLUSTRATIVE VALUE</small></span><span class="benefit-toggle" aria-hidden="true"></span></summary><div class="benefit-explanation">NOT YOUR MONEY digital collectibles are part of the BoS community identity. NFT ownership and any holder utility are subject to the collection's published terms; this book purchase does not itself mint or transfer an NFT.</div></details>
-<details class="benefit-accordion reveal"><summary><span class="benefit-number">03 / ECOSYSTEM SERVICES</span><span class="benefit-heading">Bank of Spanky Services Access</span><span class="benefit-price"><strong>$1,500</strong><small>ILLUSTRATIVE VALUE</small></span><span class="benefit-toggle" aria-hidden="true"></span></summary><div class="benefit-explanation">A guided introduction to BoS destinations such as the official store, digital experiences, educational resources and project pages. Access to a website or service is not regulated banking.</div></details>
-<details class="benefit-accordion reveal"><summary><span class="benefit-number">04 / DIGITAL VAULT EXPERIENCE</span><span class="benefit-heading">Treasury Vault Access</span><span class="benefit-price"><strong>$2,000</strong><small>ILLUSTRATIVE VALUE</small></span><span class="benefit-toggle" aria-hidden="true"></span></summary><div class="benefit-explanation">Entry to the BoS Vault portal and its curated ecosystem destinations. The Vault is a digital information and experience hub—not a deposit account, custody service or claim that customer funds are held there.</div></details>
-<details class="benefit-accordion reveal"><summary><span class="benefit-number">05 / COMMUNITY & MEMBERSHIP</span><span class="benefit-heading">Exclusive Membership Experiences</span><span class="benefit-price"><strong>$1,000</strong><small>ILLUSTRATIVE VALUE</small></span><span class="benefit-toggle" aria-hidden="true"></span></summary><div class="benefit-explanation">Community participation, member-oriented content and digital experiences where separately announced and eligibility requirements are met. Specific entitlements and timing are subject to confirmation.</div></details>
-<details class="benefit-accordion reveal"><summary><span class="benefit-number">06 / FUTURE EXPERIENCES</span><span class="benefit-heading">Additional Ecosystem Benefits</span><span class="benefit-price"><strong>$500</strong><small>ILLUSTRATIVE VALUE</small></span><span class="benefit-toggle" aria-hidden="true"></span></summary><div class="benefit-explanation">Further BoS educational, cultural and digital experiences as they become available. This allocation does not promise unannounced products, rewards, token distributions or financial benefits.</div></details>
+<div class="package-line"><span class="package-check" aria-hidden="true">✓</span><span class="package-name">BoS Book / Foundational Knowledge</span><span class="package-price">$70</span></div>
+<div class="package-line"><span class="package-check" aria-hidden="true">✓</span><span class="package-name">BoS NFT Access</span><span class="package-price">$530</span></div>
+<div class="package-line"><span class="package-check" aria-hidden="true">✓</span><span class="package-name">Bank of Spanky Services Access</span><span class="package-price">$1,500</span></div>
+<div class="package-line"><span class="package-check" aria-hidden="true">✓</span><span class="package-name">Treasury Vault Access</span><span class="package-price">$2,000</span></div>
+<div class="package-line"><span class="package-check" aria-hidden="true">✓</span><span class="package-name">Exclusive Membership Experiences</span><span class="package-price">$1,000</span></div>
+<div class="package-line"><span class="package-check" aria-hidden="true">✓</span><span class="package-name">Additional Ecosystem Benefits</span><span class="package-price">$500</span></div>
 </div>
 <div class="value-summary reveal" id="checkout"><div><div class="summary-label">TOTAL PACKAGE VALUE · PROPOSED ILLUSTRATIVE ALLOCATION</div><div class="summary-number">$5,600</div></div><div class="entry-price"><small>YOUR ENTRY PRICE</small>ONLY $70</div></div>
 <div class="checkout-notice"><strong>SECURE CHECKOUT NOT CONNECTED YET.</strong> The $70 offer is displayed as requested, but this page does not currently accept payment. Connect the official payment provider and confirm the final edition, delivery terms and package entitlements before publishing a live purchase flow.</div>
