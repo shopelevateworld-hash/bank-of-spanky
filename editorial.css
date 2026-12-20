@@ -69,3 +69,18 @@ a{color:#171717}
 
 /* BOOK FUNNEL ARTWORK */
 .book-art{object-fit:contain!important;background:linear-gradient(145deg,#07152e,#10284a)!important;padding:14px!important}
+
+/* BANK OF SPANKY BOOK PROMOTIONS IN EDITORIAL AD INVENTORY */
+.book-ad{display:flex;align-items:center;justify-content:flex-start;gap:16px;text-align:left;text-transform:none;letter-spacing:normal;border:1px solid #d8c69c;border-style:solid;background:#f5f2e9;color:#171717;min-height:150px;padding:16px}
+.book-ad:before{content:"FEATURED BOOK";color:#8b6418;letter-spacing:.16em}
+.book-ad .book-ad-art{width:104px;height:124px;object-fit:contain;background:linear-gradient(145deg,#07152e,#10284a);padding:7px;flex:0 0 auto}
+.book-ad-copy{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.book-ad-copy span{font-size:8px;letter-spacing:.16em;color:#8b6418;font-weight:700}
+.book-ad-copy strong{font-size:13px;line-height:1.25;color:#171717}
+.book-ad-copy p{font-size:10px;line-height:1.5;color:#444;margin:0}
+.book-ad-copy a{display:inline-block;margin-top:5px;padding:8px 10px;background:#171717;color:#fff;text-decoration:none;font-size:8px;letter-spacing:.12em;font-weight:800}
+.sidebar-ads .book-ad{display:block;text-align:center;padding:20px 14px}
+.sidebar-ads .book-ad .book-ad-art{display:block;width:100%;height:190px;margin:0 auto 12px}
+.sidebar-ads .book-ad-copy{align-items:center}
+.sidebar-ads .book-ad.tall .book-ad-art{height:250px}
+@media(max-width:800px){.inline-ad.book-ad{min-height:120px}.inline-ad.book-ad .book-ad-art{width:82px;height:104px}}
