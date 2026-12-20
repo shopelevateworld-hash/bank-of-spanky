@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#06130e">
+<meta name="description" content="The BANK OF SPANKY member roll — verified NFT holders and community members.">
+<title>THE MEMBERS — BANK OF SPANKY</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050b08;--panel:#0b1912;--gold:#d6b66b;--gold2:#f3dda0;--muted:#9eaa9f;--line:rgba(214,182,107,.27);--green:#79d69a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 12%,#173b29 0,#0a1b12 38%,#050907 78%);color:#f4efdf;font-family:"DM Sans",Arial,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.11;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}.topbar{width:min(1300px,100%);margin:auto;padding:25px 5vw;display:flex;justify-content:space-between;align-items:center;gap:18px}.brand{display:flex;align-items:center;gap:12px;color:var(--gold2);font-size:10px;font-weight:800;letter-spacing:.24em}.brand img{width:42px;height:42px;object-fit:contain}.back{font-size:9px;letter-spacing:.18em;color:#b6c0b6;border-bottom:1px solid var(--line);padding-bottom:6px}
+.hero{text-align:center;padding:52px 20px 30px}.eyebrow{font-size:9px;letter-spacing:.4em;color:var(--gold);font-weight:800}.hero h1{font:500 clamp(48px,8vw,88px)/.9 "Cormorant Garamond",Georgia,serif;letter-spacing:.04em;margin:17px 0 14px}.hero p{max-width:650px;margin:auto;color:#aebbb0;font-size:11px;line-height:1.9;letter-spacing:.08em}
+.shell{width:min(1160px,92vw);margin:24px auto 80px}.introline{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:18px}.introline h2{font:500 34px "Cormorant Garamond",Georgia,serif;margin:0;color:#f3dda0}.introline p{margin:5px 0 0;color:#8e9e91;font-size:9px;letter-spacing:.1em}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 24px}.stat{border:1px solid var(--line);border-radius:8px;padding:17px;background:linear-gradient(145deg,#102319,#07100b);box-shadow:0 12px 30px #0005}.stat strong{display:block;font:600 31px "Cormorant Garamond",Georgia,serif;color:var(--gold2)}.stat span{font-size:8px;letter-spacing:.18em;color:#8e9e91}
+.table-wrap{overflow:hidden;border:1px solid #d6b66b66;border-radius:12px;background:linear-gradient(145deg,rgba(15,35,24,.96),rgba(5,13,9,.98));box-shadow:0 18px 50px #0008,inset 0 1px #fff1}.table-head{padding:17px 20px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:14px}.table-head strong{font:500 25px "Cormorant Garamond",Georgia,serif;color:#f3dda0}.table-head span{font-size:8px;letter-spacing:.15em;color:#89998d}
+table{width:100%;border-collapse:collapse;text-align:left}th{padding:14px 16px;background:#d6b66b12;color:#d6b66b;font-size:8px;letter-spacing:.16em;font-weight:800;white-space:nowrap}td{padding:16px;border-top:1px solid #d6b66b1c;font-size:10px;color:#dce3d9;vertical-align:middle}tbody tr{transition:background .2s}tbody tr:hover{background:#d6b66b0b}
+.member{display:flex;align-items:center;gap:11px;min-width:145px}.avatar{width:34px;height:34px;border:1px solid #d6b66b77;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#d6b66b30,#09140d);color:var(--gold2);font:600 17px "Cormorant Garamond",Georgia,serif}.member b{display:block;font-size:10px;color:#f6edda}.member small{display:block;margin-top:4px;color:#7f9083;font-size:8px}
+.mono{font:9px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;color:#aebbb0;overflow-wrap:anywhere}.status{display:inline-flex;align-items:center;gap:6px;padding:6px 8px;border:1px solid #d6b66b55;border-radius:3px;color:#d6b66b;font-size:7px;letter-spacing:.1em;font-weight:800;white-space:nowrap}.status:before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}.status.verified{color:#9be3ae;border-color:#79d69a66;background:#79d69a0c}.status.pending{color:#c7b17a;border-color:#c7b17a55}.holder{color:#f3dda0;font-weight:800;font-size:8px;letter-spacing:.08em}
+.note{margin:18px 2px 0;padding:14px 16px;border-left:2px solid var(--gold);background:#d6b66b0a;color:#9aa99d;font-size:9px;line-height:1.8}.note b{color:#e6d19a}.footer{text-align:center;padding:24px 20px 45px;color:#718276;font-size:8px;letter-spacing:.2em}.footer b{color:var(--gold);font-weight:500}
+@media(max-width:760px){.introline{align-items:flex-start;flex-direction:column}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:26px}.table-wrap{overflow-x:auto}table{min-width:850px}.table-head{position:sticky;left:0}}
+@media(max-width:480px){.topbar{padding:18px 20px}.brand{font-size:8px}.brand img{width:34px;height:34px}.hero{padding-top:35px}.stats{grid-template-columns:1fr}.stat{display:flex;align-items:center;justify-content:space-between}.stat strong{font-size:24px}}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./index.html"><img src="./assets/images/logo.png" alt="Bank of Spanky"><span>BANK OF SPANKY</span></a><a class="back" href="./vault.html">← BACK TO THE VAULT</a></header>
+<section class="hero"><div class="eyebrow">THE PEOPLE BEHIND THE VAULT</div><h1>THE MEMBERS</h1><p>A roll call of the homies holding the line. Own a qualifying BANK OF SPANKY NFT, verify your Discord identity, and earn your place among the verified holders.</p></section>
+<main class="shell">
+<div class="introline"><div><h2>THE HOLDER REGISTRY</h2><p>COMMUNITY • COLLECTORS • VERIFIED ACCESS</p></div><div class="eyebrow">EST. IN THE SPANKY UNIVERSE</div></div>
+<section class="stats" aria-label="Member statistics"><div class="stat"><strong>06</strong><span>LISTED MEMBERS</span></div><div class="stat"><strong>04</strong><span>VERIFIED HOLDERS</span></div><div class="stat"><strong>02</strong><span>AWAITING VERIFICATION</span></div></section>
+<section class="table-wrap" aria-label="Bank of Spanky member list"><div class="table-head"><strong>THE OFFICIAL ROLL CALL</strong><span>DEMO DATA · REPLACE WITH VERIFIED MEMBER RECORDS</span></div>
+<table><thead><tr><th>MEMBER</th><th>DISCORD USERNAME</th><th>DISCORD USER ID</th><th>WALLET ADDRESS</th><th>BoS NFTs</th><th>DISCORD</th><th>MEMBER STATUS</th></tr></thead>
+<tbody>
+<tr><td><div class="member"><span class="avatar">R</span><span><b>RuggedRanger</b><small>MEMBER #001</small></span></div></td><td>@ruggedranger</td><td class="mono">1087429365102848001</td><td class="mono">7xKp...mQ42</td><td>2</td><td><span class="status verified">VERIFIED</span></td><td><span class="holder">✦ BoS VERIFIED HOLDER</span></td></tr>
+<tr><td><div class="member"><span class="avatar">V</span><span><b>VaultBandit</b><small>MEMBER #002</small></span></div></td><td>@vaultbandit</td><td class="mono">1129038475610294382</td><td class="mono">9bTq...R8wL</td><td>1</td><td><span class="status verified">VERIFIED</span></td><td><span class="holder">✦ BoS VERIFIED HOLDER</span></td></tr>
+<tr><td><div class="member"><span class="avatar">G</span><span><b>GoldDustDegen</b><small>MEMBER #003</small></span></div></td><td>@golddustdegen</td><td class="mono">1193847561029384756</td><td class="mono">4mNp...cT91</td><td>3</td><td><span class="status verified">VERIFIED</span></td><td><span class="holder">✦ BoS VERIFIED HOLDER</span></td></tr>
+<tr><td><div class="member"><span class="avatar">S</span><span><b>SpankySidekick</b><small>MEMBER #004</small></span></div></td><td>@spankysidekick</td><td class="mono">1038475610293847561</td><td class="mono">2vLs...pA77</td><td>1</td><td><span class="status verified">VERIFIED</span></td><td><span class="holder">✦ BoS VERIFIED HOLDER</span></td></tr>
+<tr><td><div class="member"><span class="avatar">C</span><span><b>CryptoCowboy</b><small>MEMBER #005</small></span></div></td><td>@cryptocowboy</td><td class="mono">1256102938475610293</td><td class="mono">Not submitted</td><td>1</td><td><span class="status pending">PENDING</span></td><td><span class="status pending">AWAITING VERIFICATION</span></td></tr>
+<tr><td><div class="member"><span class="avatar">M</span><span><b>MemeMechanic</b><small>MEMBER #006</small></span></div></td><td>@mememechanic</td><td class="mono">1302938475610293847</td><td class="mono">Not submitted</td><td>0</td><td><span class="status pending">PENDING</span></td><td><span class="status pending">AWAITING VERIFICATION</span></td></tr>
+</tbody></table></section>
+<p class="note"><b>HOW THE BADGE WORKS:</b> A member earns the <b>BoS VERIFIED HOLDER</b> badge only after both conditions are confirmed: (1) ownership of at least one qualifying BANK OF SPANKY NFT, and (2) successful Discord verification linked to that member's Discord user ID. A Discord checkmark alone, or NFT ownership alone, does not qualify.</p>
+<p class="note"><b>DEMO NOTICE:</b> Every name, Discord ID and wallet shown above is fictional placeholder data for layout testing. Replace it with real records before publishing this as an official member registry. This page is currently a static display and does not perform live wallet or Discord verification.</p>
+</main>
+<footer class="footer">BANK OF SPANKY &nbsp; • &nbsp; <b>THE HOMIES MAKE THE UNIVERSE</b> &nbsp; • &nbsp; BUILT DIFFERENT.</footer>
+</body></html>
