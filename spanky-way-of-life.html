@@ -131,7 +131,7 @@ function render(){
     const last = Math.min(pages.length-1, first + (isMobile ? 0 : 1));
     const makePage = (idx, side) => {
       const p = pages[idx];
-      return '<article class="page '+side+' page-turn"><div class="page-content"><div class="page-kicker">SPANKY — THE WAY OF LIFE · CHAPTER '+String(idx+1).padStart(2,'0')+'</div><h2>'+p[0]+'</h2><div class="body">'+p[1].split('\\n\\n').map(x=>'<p>'+x+'</p>').join('')+'</div><div class="page-number"><span>BANK OF SPANKY</span><span>'+String(idx+1).padStart(2,'0')+' / 30</span></div></div></article>';
+      return '<article class="page '+side+' page-turn"><div class="page-content"><div class="page-kicker">SPANKY — THE WAY OF LIFE · CHAPTER '+String(idx+1).padStart(2,'0')+'</div><h2>'+p[0]+'</h2><div class="body">'+p[1].split(String.fromCharCode(10)+String.fromCharCode(10)).map(x=>'<p>'+x+'</p>').join('')+'</div><div class="page-number"><span>BANK OF SPANKY</span><span>'+String(idx+1).padStart(2,'0')+' / 30</span></div></div></article>';
     };
     if(isMobile){book.innerHTML=makePage(first,'right');}
     else if(last===first){book.innerHTML=makePage(first,'left')+'<div class="spine"></div><div class="page right"></div>';}
